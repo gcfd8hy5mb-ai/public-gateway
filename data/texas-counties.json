@@ -10824,6 +10824,20 @@
       "reviewStatus": "Official or district-branded page identified in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "label": "Jim Wells — Property tax search",
+      "url": "https://jimwells.propertytaxpayments.net/search",
+      "source": "https://jimwells.propertytaxpayments.net/search",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 1,
+      "jurisdiction": "Jim Wells County",
+      "status": "Published search form inspected; individual queries not tested.",
+      "reviewStatus": "Search form inspected; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-11-28",
+      "access": "See agency terms"
     }
   ],
   "Johnson": [
@@ -11204,6 +11218,21 @@
       "status": "Published search or service page identified; queries not tested.",
       "reviewStatus": "Source indexed in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
+      "access": "See agency terms"
+    },
+    {
+      "label": "Kenedy — Appraisal search",
+      "url": "https://esearch.kenedycad.org/",
+      "source": "https://kenedycad.org/",
+      "recordTypes": [
+        "Property Records",
+        "Property Appraisals"
+      ],
+      "destinationTier": 1,
+      "jurisdiction": "Kenedy County",
+      "status": "Published search form inspected; individual queries not tested.",
+      "reviewStatus": "Search form inspected; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-11-28",
       "access": "See agency terms"
     }
   ],
@@ -12435,6 +12464,21 @@
       "status": "Appraisal district website listed by Texas Association of Appraisal Districts; not a direct record search.",
       "reviewStatus": "Association directory link identified; endpoint not independently tested",
       "access": "See agency for terms"
+    },
+    {
+      "label": "Live Oak — Appraisal search",
+      "url": "https://liveoakappraisal.com/home",
+      "source": "https://liveoakappraisal.com/",
+      "recordTypes": [
+        "Property Records",
+        "Property Appraisals"
+      ],
+      "destinationTier": 1,
+      "jurisdiction": "Live Oak County",
+      "status": "Published search form inspected; individual queries not tested.",
+      "reviewStatus": "Search form inspected; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-11-28",
+      "access": "See agency terms"
     }
   ],
   "Llano": [
