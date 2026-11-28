@@ -13556,6 +13556,21 @@
       "status": "Appraisal district website listed by Texas Association of Appraisal Districts; not a direct record search.",
       "reviewStatus": "Association directory reference reviewed; destination not independently tested",
       "access": "See agency for terms"
+    },
+    {
+      "label": "Milam — Appraisal search",
+      "url": "https://esearch.milamad.org/",
+      "source": "https://esearch.milamad.org/",
+      "recordTypes": [
+        "Property Records",
+        "Property Appraisals"
+      ],
+      "destinationTier": 1,
+      "jurisdiction": "Milam County",
+      "status": "Published search interface identified; individual queries not tested.",
+      "reviewStatus": "Search interface identified in published source; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-11-28",
+      "access": "See agency terms"
     }
   ],
   "Mills": [
@@ -13635,6 +13650,21 @@
       "status": "Appraisal district website listed by Texas Association of Appraisal Districts; not a direct record search.",
       "reviewStatus": "Association directory reference reviewed; destination not independently tested",
       "access": "See agency for terms"
+    },
+    {
+      "label": "Mills — Appraisal search",
+      "url": "https://esearch.millscad.org/",
+      "source": "https://esearch.millscad.org/",
+      "recordTypes": [
+        "Property Records",
+        "Property Appraisals"
+      ],
+      "destinationTier": 1,
+      "jurisdiction": "Mills County",
+      "status": "Published search interface identified; individual queries not tested.",
+      "reviewStatus": "Search interface identified in published source; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-11-28",
+      "access": "Commercial use requires provider approval; see agency terms"
     }
   ],
   "Mitchell": [
@@ -16736,6 +16766,21 @@
       "status": "Appraisal district website listed by Texas Association of Appraisal Districts; not a direct record search.",
       "reviewStatus": "Association directory reference reviewed; destination not independently tested",
       "access": "See agency for terms"
+    },
+    {
+      "label": "Sherman — Appraisal search",
+      "url": "https://www.shermancad.org/home",
+      "source": "https://www.shermancad.org/",
+      "recordTypes": [
+        "Property Records",
+        "Property Appraisals"
+      ],
+      "destinationTier": 1,
+      "jurisdiction": "Sherman County",
+      "status": "Published search interface identified; individual queries not tested.",
+      "reviewStatus": "Search interface identified in published source; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-11-28",
+      "access": "See agency terms"
     }
   ],
   "Smith": [
@@ -17109,6 +17154,21 @@
       "status": "Appraisal district website listed by Texas Association of Appraisal Districts; not a direct record search.",
       "reviewStatus": "Association directory reference reviewed; destination not independently tested",
       "access": "See agency for terms"
+    },
+    {
+      "label": "Stonewall — Appraisal search",
+      "url": "https://www.stonewallcad.org/home",
+      "source": "https://www.stonewallcad.org/",
+      "recordTypes": [
+        "Property Records",
+        "Property Appraisals"
+      ],
+      "destinationTier": 1,
+      "jurisdiction": "Stonewall County",
+      "status": "Published search interface identified; individual queries not tested.",
+      "reviewStatus": "Search interface identified in published source; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-11-28",
+      "access": "See agency terms"
     }
   ],
   "Sutton": [
@@ -17152,6 +17212,21 @@
       "status": "Appraisal district website listed by Texas Association of Appraisal Districts; not a direct record search.",
       "reviewStatus": "Association directory reference reviewed; destination not independently tested",
       "access": "See agency for terms"
+    },
+    {
+      "label": "Sutton — Appraisal search",
+      "url": "https://esearch.suttoncad.com/",
+      "source": "https://esearch.suttoncad.com/",
+      "recordTypes": [
+        "Property Records",
+        "Property Appraisals"
+      ],
+      "destinationTier": 1,
+      "jurisdiction": "Sutton County",
+      "status": "Published search interface identified; individual queries not tested.",
+      "reviewStatus": "Search interface identified in published source; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-11-28",
+      "access": "See agency terms"
     }
   ],
   "Swisher": [
@@ -18977,6 +19052,35 @@
       "status": "Appraisal district website listed by Texas Association of Appraisal Districts; not a direct record search.",
       "reviewStatus": "Association directory reference reviewed; destination not independently tested",
       "access": "See agency for terms"
+    },
+    {
+      "label": "Wilson — Appraisal search",
+      "url": "https://esearch.wilson-cad.org/",
+      "source": "https://esearch.wilson-cad.org/",
+      "recordTypes": [
+        "Property Records",
+        "Property Appraisals"
+      ],
+      "destinationTier": 1,
+      "jurisdiction": "Wilson County",
+      "status": "Published search interface identified; individual queries not tested.",
+      "reviewStatus": "Search interface identified in published source; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-11-28",
+      "access": "See agency terms"
+    },
+    {
+      "label": "Wilson — Property tax search",
+      "url": "https://esearch.tax.wilsoncountytx.gov/",
+      "source": "https://esearch.tax.wilsoncountytx.gov/",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 1,
+      "jurisdiction": "Wilson County",
+      "status": "Published search interface identified; individual queries not tested.",
+      "reviewStatus": "Search interface identified in published source; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-11-28",
+      "access": "See agency terms"
     }
   ],
   "Winkler": [
