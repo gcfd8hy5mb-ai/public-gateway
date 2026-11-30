@@ -6242,6 +6242,20 @@
       "reviewStatus": "Official source identified in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-26",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.co.crosby.tx.us/page/crosby.County.Clerk",
+      "label": "Crosby — County clerk recording referral",
+      "source": "https://www.co.crosby.tx.us/page/crosby.County.Clerk",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Crosby County",
+      "status": "Official clerk publishes recording fees and responsibilities; no direct search confirmed.",
+      "reviewStatus": "Published official source inspected; individual queries and commercial-use clearance not verified",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
     }
   ],
   "Culberson": [
@@ -8608,6 +8622,21 @@
       "reviewStatus": "Search page located in web research; interactive queries and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.garzacounty.gov/page/clerk.public.records",
+      "label": "Garza — Recording and search request guidance",
+      "source": "https://www.garzacounty.gov/page/clerk.public.records",
+      "recordTypes": [
+        "Land and Deed Records",
+        "Tax Liens"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Garza County",
+      "status": "Official clerk describes deed and lien custody and search fees; no direct search confirmed.",
+      "reviewStatus": "Published official source inspected; individual queries and commercial-use clearance not verified",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
     }
   ],
   "Gillespie": [
@@ -10672,6 +10701,20 @@
       "reviewStatus": "Source inspected; direct official appraisal route remains pending",
       "reviewedOn": "2026-11-30",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.texasonlinerecords.com/realproperty/?office_id=2",
+      "label": "Hopkins — Real property records login",
+      "source": "https://newtools.cira.state.tx.us/page/hopkins.County.Clerk",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Hopkins County",
+      "status": "County links portal for records from 1967 onward; login required.",
+      "reviewStatus": "Published official source inspected; individual queries and commercial-use clearance not verified",
+      "reviewedOn": "2026-11-30",
+      "access": "Login required; see provider terms"
     }
   ],
   "Houston": [
@@ -13841,6 +13884,20 @@
       "reviewStatus": "Official district source reviewed; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-30",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.co.lynn.tx.us/page/county.clerk",
+      "label": "Lynn — Official public record requests",
+      "source": "https://www.co.lynn.tx.us/page/county.clerk",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Lynn County",
+      "status": "Clerk provides official record request form; no direct deed search confirmed.",
+      "reviewStatus": "Published official source inspected; individual queries and commercial-use clearance not verified",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
     }
   ],
   "Madison": [
@@ -14563,6 +14620,20 @@
       "status": "Published search or service page identified; queries not tested.",
       "reviewStatus": "Source indexed in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://medina.tx.publicsearch.us/",
+      "label": "Medina — Official property records search",
+      "source": "https://www.medinatx.gov/page/county.clerk",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 1,
+      "jurisdiction": "Medina County",
+      "status": "County-branded search form visible; individual queries not tested.",
+      "reviewStatus": "Published official source inspected; individual queries and commercial-use clearance not verified",
+      "reviewedOn": "2026-11-30",
       "access": "See agency terms"
     }
   ],
@@ -20170,6 +20241,20 @@
       "reviewStatus": "Search interface identified in web index; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms; no automated collection authorized"
+    },
+    {
+      "url": "https://www.co.waller.tx.us/page/CC.RealProperty",
+      "label": "Waller — Real property records guidance",
+      "source": "https://www.co.waller.tx.us/page/CC.RealProperty",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Waller County",
+      "status": "County links online records from 1994 onward; linked vendor requires login.",
+      "reviewStatus": "Published official source inspected; individual queries and commercial-use clearance not verified",
+      "reviewedOn": "2026-11-30",
+      "access": "Linked vendor requires login; see provider terms"
     }
   ],
   "Ward": [
@@ -20553,6 +20638,20 @@
       "status": "Appraisal district website listed by Texas Association of Appraisal Districts; not a direct record search.",
       "reviewStatus": "Association directory reference reviewed; destination not independently tested",
       "access": "See agency for terms"
+    },
+    {
+      "url": "https://wichitacountytx.com/locations/county-clerk/",
+      "label": "Wichita — County clerk deed records contact",
+      "source": "https://wichitacountytx.com/locations/county-clerk/",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Wichita County",
+      "status": "Official clerk confirms deed recording responsibility; contact referral, not direct search.",
+      "reviewStatus": "Published official source inspected; individual queries and commercial-use clearance not verified",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
     }
   ],
   "Wilbarger": [
