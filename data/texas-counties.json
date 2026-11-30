@@ -6096,6 +6096,35 @@
       "reviewStatus": "Official source identified in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-26",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://cranetx.countygovernmentrecords.com/CraneTX/web/",
+      "label": "Crane — Official recorded documents portal",
+      "source": "https://newtools.cira.state.tx.us/page/crane.County.Clerk",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Crane County",
+      "status": "County-linked portal disclaimer accessible; acceptance and search functionality not tested.",
+      "reviewStatus": "Official published source reviewed; individual queries and terms not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency or provider terms"
+    },
+    {
+      "url": "https://newtools.cira.state.tx.us/page/crane.County.Clerk",
+      "label": "Crane — Clerk recording and foreclosure notices",
+      "source": "https://newtools.cira.state.tx.us/page/crane.County.Clerk",
+      "recordTypes": [
+        "Land and Deed Records",
+        "Foreclosure Records"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Crane County",
+      "status": "Official clerk publishes records request and foreclosure notices.",
+      "reviewStatus": "Official published source reviewed; individual queries and terms not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency or provider terms"
     }
   ],
   "Crockett": [
@@ -6715,6 +6744,20 @@
       "reviewStatus": "Official source identified in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-26",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://deltacountytx-web.tylerhost.net/web/user/disclaimer",
+      "label": "Delta — County records portal candidate",
+      "source": "https://deltacountytx-web.tylerhost.net/web/user/disclaimer",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Delta County",
+      "status": "Indexed county-branded disclaimer; automated access returned 403; county referral and search coverage pending.",
+      "reviewStatus": "Indexed source only; destination blocked; county designation pending",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency or provider terms"
     }
   ],
   "DeWitt": [
@@ -9638,6 +9681,34 @@
       "reviewStatus": "Destination opened; readable search form unavailable; verification pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.hamiltoncountytx.gov/169/County-Clerk",
+      "label": "Hamilton — County clerk land records guidance",
+      "source": "https://www.hamiltoncountytx.gov/169/County-Clerk",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Hamilton County",
+      "status": "Official clerk describes real property recording; no search tested.",
+      "reviewStatus": "Official published source reviewed; individual queries and terms not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency or provider terms"
+    },
+    {
+      "url": "https://www.hamiltoncountytx.gov/192/Notice-of-Foreclosure-Sales",
+      "label": "Hamilton — Foreclosure notice guidance",
+      "source": "https://www.hamiltoncountytx.gov/192/Notice-of-Foreclosure-Sales",
+      "recordTypes": [
+        "Foreclosure Records"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Hamilton County",
+      "status": "Official county notice page identified; sale details not verified.",
+      "reviewStatus": "Official published source reviewed; individual queries and terms not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency or provider terms"
     }
   ],
   "Hansford": [
@@ -9819,6 +9890,21 @@
       "reviewStatus": "Official or district-branded page identified in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.hardincountytx.gov/page/County.Clerk",
+      "label": "Hardin — Official deed and lien records guidance",
+      "source": "https://www.hardincountytx.gov/page/County.Clerk",
+      "recordTypes": [
+        "Land and Deed Records",
+        "Tax Liens"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Hardin County",
+      "status": "Clerk identifies deeds and liens and links search vendor; individual searches not tested.",
+      "reviewStatus": "Official published source reviewed; individual queries and terms not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency or provider terms"
     }
   ],
   "Harrison": [
@@ -10087,6 +10173,21 @@
       "reviewStatus": "Search interface identified in published source; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.haskellcountytx.gov/1206/County-Clerk",
+      "label": "Haskell — Clerk recordings and foreclosure notices",
+      "source": "https://www.haskellcountytx.gov/1206/County-Clerk",
+      "recordTypes": [
+        "Land and Deed Records",
+        "Foreclosure Records"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Haskell County",
+      "status": "Official clerk recording guidance and foreclosure notices; direct deed search not confirmed.",
+      "reviewStatus": "Official published source reviewed; individual queries and terms not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency or provider terms"
     }
   ],
   "Hays": [
