@@ -13477,6 +13477,21 @@
       "status": "Appraisal district website listed by Texas Association of Appraisal Districts; not a direct record search.",
       "reviewStatus": "Association directory reference reviewed; destination not independently tested",
       "access": "See agency for terms"
+    },
+    {
+      "label": "Menard — Appraisal search",
+      "url": "https://menardcad.org/",
+      "source": "https://menardcad.org/",
+      "recordTypes": [
+        "Property Records",
+        "Property Appraisals"
+      ],
+      "destinationTier": 1,
+      "jurisdiction": "Menard County",
+      "status": "Search form inspected; individual queries not tested.",
+      "reviewStatus": "Official search form reviewed; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
     }
   ],
   "Midland": [
@@ -13771,16 +13786,17 @@
     {
       "label": "Mitchell appraisal district — agency website",
       "url": "https://www.mitchellcad.org/",
-      "source": "https://taad.org/resources/texas-cad-websites/",
+      "source": "https://esearch.mitchellcad.org/TermsOfUse",
       "recordTypes": [
         "Property Records",
         "Property Appraisals"
       ],
       "destinationTier": 4,
       "jurisdiction": "Mitchell County",
-      "status": "Appraisal district website listed by Texas Association of Appraisal Districts; not a direct record search.",
-      "reviewStatus": "Association directory reference reviewed; destination not independently tested",
-      "access": "See agency for terms"
+      "status": "Appraisal district referral; direct search withheld pending provider authorization.",
+      "reviewStatus": "Search form and provider terms inspected; direct integration deferred",
+      "access": "Search provider restricts commercial use and unauthorized linking; obtain provider approval before commercial integration.",
+      "reviewedOn": "2026-11-30"
     }
   ],
   "Montague": [
@@ -14566,17 +14582,18 @@
     },
     {
       "label": "Nueces appraisal district — agency website",
-      "url": "https://www.ncadistrict.com/",
-      "source": "https://taad.org/resources/texas-cad-websites/",
+      "url": "https://nuecescad.net/",
+      "source": "https://esearch.nuecescad.net/TermsOfUse",
       "recordTypes": [
         "Property Records",
         "Property Appraisals"
       ],
       "destinationTier": 4,
       "jurisdiction": "Nueces County",
-      "status": "Appraisal district website listed by Texas Association of Appraisal Districts; not a direct record search.",
-      "reviewStatus": "Association directory reference reviewed; destination not independently tested",
-      "access": "See agency for terms"
+      "status": "Appraisal district referral; direct search withheld pending provider authorization.",
+      "reviewStatus": "Search form and provider terms inspected; direct integration deferred",
+      "access": "Search provider restricts commercial use and unauthorized linking; obtain provider approval before commercial integration.",
+      "reviewedOn": "2026-11-30"
     }
   ],
   "Ochiltree": [
