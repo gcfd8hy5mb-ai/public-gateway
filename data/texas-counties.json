@@ -1678,8 +1678,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Anderson County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Anderson County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County clerk",
@@ -1745,6 +1752,20 @@
       "reviewStatus": "Portal title confirmed; content not readable in research browser",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.andersoncountytx.gov/page/County.assessor.collector",
+      "label": "Anderson — Property tax agency guidance",
+      "source": "https://www.andersoncountytx.gov/page/County.assessor.collector",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Anderson County",
+      "status": "Official county instructions link tax search; destination timed out.",
+      "reviewStatus": "Published source reviewed; individual queries not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
     }
   ],
   "Andrews": [
@@ -1759,8 +1780,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Andrews County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Andrews County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "Official record search guidance",
@@ -1828,8 +1856,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Angelina County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Angelina County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County clerk",
@@ -1888,6 +1923,20 @@
       "reviewStatus": "Published source reviewed; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-26",
       "access": "See agency terms; use official service directly"
+    },
+    {
+      "url": "https://www.angelinacounty.net/tax/",
+      "label": "Angelina — Property tax agency guidance",
+      "source": "https://www.angelinacounty.net/tax/",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Angelina County",
+      "status": "Official tax office referral; linked ACT search terms restrict use to taxpayer research and payment unless written permission obtained.",
+      "reviewStatus": "Published source reviewed; individual queries not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "ACT terms require written permission for other uses; see https://actweb.acttax.com/angelina/angelina/terms.jsp"
     }
   ],
   "Aransas": [
@@ -1902,8 +1951,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Aransas County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Aransas County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County clerk self-service links",
@@ -2034,8 +2090,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Armstrong County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Armstrong County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County and district clerk",
@@ -2077,8 +2140,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Atascosa County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Atascosa County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County clerk search links",
@@ -2158,8 +2228,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Austin County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Austin County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County clerk records and fee guidance",
@@ -2215,8 +2292,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Bailey County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Bailey County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County clerk",
@@ -2272,8 +2356,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Bandera County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Bandera County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County clerk official records guidance",
@@ -2329,8 +2420,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Bastrop County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Bastrop County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County clerk records divisions",
@@ -2373,6 +2471,20 @@
       "reviewStatus": "Search page identified; interactive audit and terms review pending",
       "reviewedOn": "2026-11-26",
       "access": "See agency terms; no automated record retrieval"
+    },
+    {
+      "url": "https://bastrop.propertytaxpayments.net/search",
+      "label": "Bastrop — Property tax search",
+      "source": "https://bastrop.propertytaxpayments.net/search",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 1,
+      "jurisdiction": "Bastrop County",
+      "status": "County-branded tax search form visible; individual queries and terms not tested.",
+      "reviewStatus": "Published source reviewed; individual queries not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
     }
   ],
   "Baylor": [
@@ -2387,8 +2499,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Baylor County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Baylor County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County clerk",
@@ -2444,8 +2563,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Bee County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Bee County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County clerk public search links",
@@ -2501,8 +2627,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Bell County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Bell County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "Official recorded documents search",
@@ -2558,6 +2691,20 @@
       "reviewStatus": "Source reviewed; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-26",
       "access": "Use official service directly; see agency terms"
+    },
+    {
+      "url": "https://bellcad.org/",
+      "label": "Bell — Property tax agency guidance",
+      "source": "https://bellcad.org/",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Bell County",
+      "status": "District states tax amounts available through property search; county tax assessor does not collect property taxes.",
+      "reviewStatus": "Published source reviewed; individual queries not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
     }
   ],
   "Blanco": [
@@ -2572,8 +2719,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Blanco County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Blanco County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "Recorded documents and foreclosure search",
@@ -2642,8 +2796,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Borden County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Borden County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County clerk certificate guidance",
@@ -2699,8 +2860,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Bosque County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Bosque County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County clerk records guidance",
@@ -2797,6 +2965,20 @@
       "reviewStatus": "Official source identified in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-26",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.bosquecountytaxoffice.com/Search",
+      "label": "Bosque — Property tax search",
+      "source": "https://www.bosquecountytaxoffice.com/Search",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 1,
+      "jurisdiction": "Bosque County",
+      "status": "Tax search form visible; individual queries and terms not tested.",
+      "reviewStatus": "Published source reviewed; individual queries not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
     }
   ],
   "Bowie": [
@@ -2811,8 +2993,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Bowie County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Bowie County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County clerk",
@@ -3000,8 +3189,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Brazos County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Brazos County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "Official recorded documents search",
@@ -3055,6 +3251,20 @@
       "reviewStatus": "Search form reviewed; interactive audit pending",
       "reviewedOn": "2026-11-26",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://brazoscountytx.gov/tax-assessor/",
+      "label": "Brazos — Property tax agency guidance",
+      "source": "https://brazoscountytx.gov/tax-assessor/",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Brazos County",
+      "status": "Official county tax office links payment service and tax rate documentation; individual search not tested.",
+      "reviewStatus": "Published source reviewed; individual queries not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
     }
   ],
   "Brewster": [
@@ -3069,8 +3279,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Brewster County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Brewster County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County clerk",
@@ -3138,8 +3355,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Briscoe County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Briscoe County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County and district clerk",
@@ -3195,8 +3419,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Brooks County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Brooks County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County clerk",
@@ -3264,8 +3495,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Brown County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Brown County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County clerk",
@@ -3321,8 +3559,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Burleson County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Burleson County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "Official recorded documents search",
@@ -3377,6 +3622,20 @@
       "reviewStatus": "District-branded search page indexed in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.burlesoncountytx.gov/page/gov.tax.assessor",
+      "label": "Burleson — Property tax agency guidance",
+      "source": "https://www.burlesoncountytx.gov/page/gov.tax.assessor",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Burleson County",
+      "status": "Official county tax office referral; linked BIS search restricts commercial use and unauthorized linking.",
+      "reviewStatus": "Published source reviewed; individual queries not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "BIS commercial-use and linking restrictions; see https://esearch.burlesoncountytax.org/TermsOfUse"
     }
   ],
   "Burnet": [
@@ -3528,8 +3787,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Caldwell County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Caldwell County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County clerk official records guidance",
@@ -3695,8 +3961,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Callahan County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Callahan County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County clerk",
@@ -3901,8 +4174,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Camp County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Camp County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County clerk",
@@ -4208,8 +4488,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Castro County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Castro County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County clerk official records links",
@@ -4279,8 +4566,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Chambers County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Chambers County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "Official recorded documents search",
@@ -4765,8 +5059,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Coke County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Coke County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County clerk online records links",
@@ -4908,8 +5209,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Collingsworth County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Collingsworth County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County clerk recording guidance",
@@ -5303,8 +5611,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Concho County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Concho County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County and district clerk online records guidance",
@@ -5433,8 +5748,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Coryell County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Coryell County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "Official public records division",
@@ -5618,8 +5940,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Crane County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Crane County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County clerk records request guidance",
@@ -5761,8 +6090,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Crosby County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Crosby County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "Texas Tech historical county archives",
@@ -5832,8 +6168,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Culberson County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Culberson County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County clerk",
@@ -5915,8 +6258,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Dallam County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Dallam County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County and district clerk",
@@ -6015,8 +6365,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Dawson County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Dawson County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County clerk certificate guidance",
@@ -6098,8 +6455,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Deaf Smith County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Deaf Smith County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County clerk deed search links",
@@ -6342,8 +6706,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Dickens County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Dickens County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County clerk online records links",
@@ -6498,8 +6869,15 @@
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
       "label": "State Comptroller — select Donley County for appraisal and tax contacts",
       "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/",
-      "status": "state directory referral; not a direct local portal",
-      "reviewStatus": "not independently reviewed"
+      "status": "State directory provides local tax office and appraisal district contacts; not an individual tax record search.",
+      "reviewStatus": "Statewide directory reviewed; individual county destination not independently tested",
+      "recordTypes": [
+        "Property Tax Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Donley County",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency contact directory"
     },
     {
       "label": "County clerk recording guidance",
