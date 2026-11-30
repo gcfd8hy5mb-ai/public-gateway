@@ -2898,13 +2898,17 @@
       "label": "County clerk certificate guidance",
       "url": "https://www.co.borden.tx.us/page/County.Clerk",
       "recordTypes": [
-        "Vital Records"
+        "Vital Records",
+        "Land and Deed Records",
+        "Foreclosure Records"
       ],
-      "status": "Agency or archive guidance; not necessarily direct search.",
-      "access": "See agency for terms and eligibility",
+      "status": "Clerk publishes recording and copy fees and states office does not conduct real property searches; foreclosure notice listing includes historical notice.",
+      "access": "See agency terms",
       "source": "https://www.co.borden.tx.us/page/County.Clerk",
-      "reviewStatus": "Source identified in web research; interactive functionality not tested",
-      "reviewedOn": "2026-11-26"
+      "reviewStatus": "Official published source inspected; individual queries and provider terms not tested",
+      "reviewedOn": "2026-11-30",
+      "destinationTier": 4,
+      "jurisdiction": "Borden County"
     },
     {
       "label": "Borden appraisal district — agency website",
@@ -6374,13 +6378,17 @@
       "label": "County and district clerk",
       "url": "https://www.co.dallam.tx.us/county/clerk.shtml",
       "recordTypes": [
-        "Public Records"
+        "Public Records",
+        "Land and Deed Records",
+        "Foreclosure Records"
       ],
-      "status": "Official agency guidance or linked services; not a direct search.",
-      "access": "See agency for terms and eligibility",
+      "status": "Clerk confirms real estate recording and foreclosure notice custody; contact office for access.",
+      "access": "See agency terms",
       "source": "https://www.co.dallam.tx.us/county/clerk.shtml",
-      "reviewStatus": "Official source identified in web research; interactive functionality not tested",
-      "reviewedOn": "2026-11-26"
+      "reviewStatus": "Official published source inspected; individual queries and provider terms not tested",
+      "reviewedOn": "2026-11-30",
+      "destinationTier": 4,
+      "jurisdiction": "Dallam County"
     },
     {
       "label": "Dallam appraisal district — agency website",
@@ -9301,6 +9309,20 @@
       "reviewStatus": "Official or district-branded page identified in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://grimes.tx.publicsearch.us/",
+      "label": "Grimes — Official property records search",
+      "source": "https://grimescountytexas.gov/county-clerk",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 1,
+      "jurisdiction": "Grimes County",
+      "status": "County-branded property search form visible; individual queries not tested.",
+      "reviewStatus": "Official published source inspected; individual queries and provider terms not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
     }
   ],
   "Guadalupe": [
@@ -9525,6 +9547,20 @@
       "status": "Published service page identified; individual queries not tested.",
       "reviewStatus": "Official or district-branded page identified in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://www.co.hall.tx.us/page/hall.Official.Public.Records",
+      "label": "Hall — Official public records recording guidance",
+      "source": "https://www.co.hall.tx.us/page/hall.Official.Public.Records",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Hall County",
+      "status": "Clerk publishes recording requirements and fees; no direct search confirmed.",
+      "reviewStatus": "Official published source inspected; individual queries and provider terms not tested",
+      "reviewedOn": "2026-11-30",
       "access": "See agency terms"
     }
   ],
