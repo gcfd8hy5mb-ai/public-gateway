@@ -607,6 +607,20 @@
       "reviewStatus": "Official county source identified; linked service functionality and terms not tested",
       "reviewedOn": "2026-11-30",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://countyclerk.traviscountytx.gov/departments/recording/search-copies-of-records/",
+      "label": "Travis — Recording search and copy guidance",
+      "source": "https://countyclerk.traviscountytx.gov/departments/recording/search-copies-of-records/",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Travis County",
+      "status": "Official recording guidance; linked portal returned HTTP 502.",
+      "reviewStatus": "Official published source reviewed; individual queries and terms not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
     }
   ],
   "Collin": [
@@ -1001,6 +1015,21 @@
       "reviewStatus": "Search page located in web research; interactive queries and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.fortbendcountytx.gov/government/departments/county-clerk/online-record-search",
+      "label": "Fort Bend — Official public records search guidance",
+      "source": "https://www.fortbendcountytx.gov/government/departments/county-clerk/online-record-search",
+      "recordTypes": [
+        "Land and Deed Records",
+        "Mortgage Records"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Fort Bend County",
+      "status": "Official clerk page describes deed, mortgage and lien records; search execution not tested.",
+      "reviewStatus": "Official published source reviewed; individual queries and terms not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
     }
   ],
   "El Paso": [
@@ -1062,6 +1091,35 @@
       "status": "Published service or service entry identified; individual queries and transactions not tested.",
       "reviewStatus": "Published source or agency link identified; destination functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://apps.epcountytx.gov/publicrecords/OfficialPublicRecords",
+      "label": "El Paso — Official public records search",
+      "source": "https://www.epcountytx.gov/576/Records-Search",
+      "recordTypes": [
+        "Land and Deed Records",
+        "Mortgage Records"
+      ],
+      "destinationTier": 1,
+      "jurisdiction": "El Paso County",
+      "status": "County-linked search form visible; JavaScript required; deed of trust series has coverage limitations.",
+      "reviewStatus": "Official published source reviewed; individual queries and terms not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://kofilequicklinks.com/ElPaso/Default.aspx",
+      "label": "El Paso — Historic deed indexes",
+      "source": "https://www.epcountytx.gov/576/Records-Search",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "El Paso County",
+      "status": "County-designated historical indexes through 1963; viewing and purchase options vary.",
+      "reviewStatus": "Official published source reviewed; individual queries and terms not tested",
+      "reviewedOn": "2026-11-30",
       "access": "See agency terms"
     }
   ],
@@ -8472,6 +8530,20 @@
       "reviewStatus": "Search page located in web research; interactive queries and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.galvestoncountytx.gov/our-county/county-clerk/real-property",
+      "label": "Galveston — Real property records guidance",
+      "source": "https://www.galvestoncountytx.gov/our-county/county-clerk/real-property",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Galveston County",
+      "status": "Official indexed page advertises search; automated access returned 403.",
+      "reviewStatus": "Official published source reviewed; individual queries and terms not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
     }
   ],
   "Garza": [
@@ -11708,6 +11780,34 @@
       "status": "Municipal government linked map; interactive rendering not verified.",
       "reviewStatus": "Published source inspected; interactive queries and terms audit pending",
       "reviewedOn": "2026-11-26",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://www.johnsoncountytx.org/government/county-clerk/land-records-vitals/real-property",
+      "label": "Johnson — Real property search and copy guidance",
+      "source": "https://www.johnsoncountytx.org/government/county-clerk/land-records-vitals/real-property",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Johnson County",
+      "status": "Official clerk page identifies property search; linked service not tested.",
+      "reviewStatus": "Official published source reviewed; individual queries and terms not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://www.johnsoncountytx.org/government/county-clerk/land-records-vitals/foreclosure-sales",
+      "label": "Johnson — Foreclosure notice guidance",
+      "source": "https://www.johnsoncountytx.org/government/county-clerk/land-records-vitals/foreclosure-sales",
+      "recordTypes": [
+        "Foreclosure Records"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Johnson County",
+      "status": "Clerk explains notice access; sale outcomes not maintained by clerk.",
+      "reviewStatus": "Official published source reviewed; individual queries and terms not tested",
+      "reviewedOn": "2026-11-30",
       "access": "See agency terms"
     }
   ],
@@ -16733,13 +16833,16 @@
       "label": "County clerk",
       "url": "https://randallcounty.gov/182/County-Clerk",
       "recordTypes": [
-        "Public Records"
+        "Public Records",
+        "Land and Deed Records"
       ],
-      "status": "Official agency guidance or linked services; not a direct search.",
-      "access": "See agency for terms and eligibility",
+      "status": "Clerk page includes deed filing guidance; not a direct search.",
+      "access": "See agency terms",
       "source": "https://randallcounty.gov/182/County-Clerk",
-      "reviewStatus": "Official source identified in web research; interactive functionality not tested",
-      "reviewedOn": "2026-11-26"
+      "reviewStatus": "Official published source reviewed; individual queries and terms not tested",
+      "reviewedOn": "2026-11-30",
+      "destinationTier": 4,
+      "jurisdiction": "Randall County"
     },
     {
       "label": "Randall appraisal district — agency website",
