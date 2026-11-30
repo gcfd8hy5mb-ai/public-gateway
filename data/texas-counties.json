@@ -13895,17 +13895,31 @@
     {
       "label": "Montague appraisal district — agency website",
       "url": "https://montaguecad.net/",
-      "source": "https://taad.org/resources/texas-cad-websites/",
+      "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/montague.php",
       "recordTypes": [
         "Property Records",
         "Property Appraisals"
       ],
       "destinationTier": 4,
       "jurisdiction": "Montague County",
-      "status": "Agency endpoint redirects to vendor portal; search form not readable in automated inspection.",
-      "reviewStatus": "Agency endpoint checked; direct search form not verified",
+      "status": "State directory identifies vendor; stable vendor endpoint redirects to unreadable portal shell.",
+      "reviewStatus": "Source inspected; direct search verification pending",
       "access": "See agency for terms",
       "reviewedOn": "2026-11-30"
+    },
+    {
+      "label": "Montague — County clerk online records search",
+      "url": "https://public.lgsonlinesolutions.com/ors.html",
+      "source": "https://www.co.montague.tx.us/",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 2,
+      "status": "County homepage links clerk online records service; record categories and search form require browser confirmation.",
+      "reviewStatus": "Official referral inspected; destination returned no readable content",
+      "jurisdiction": "Montague County",
+      "reviewedOn": "2026-11-30",
+      "access": "See provider terms; commercial-use clearance not verified"
     }
   ],
   "Montgomery": [
@@ -17102,15 +17116,15 @@
     {
       "label": "Somervell appraisal district — agency website",
       "url": "https://www.somervellcad.net/",
-      "source": "https://taad.org/resources/texas-cad-websites/",
+      "source": "https://comptroller.texas.gov/taxes/property-tax/county-directory/somervell.php",
       "recordTypes": [
         "Property Records",
         "Property Appraisals"
       ],
       "destinationTier": 4,
       "jurisdiction": "Somervell County",
-      "status": "Agency endpoint redirects to vendor portal; search form not readable in automated inspection.",
-      "reviewStatus": "Agency endpoint checked; direct search form not verified",
+      "status": "State directory confirms district website; direct search not verified.",
+      "reviewStatus": "Source inspected; direct search verification pending",
       "access": "See agency for terms",
       "reviewedOn": "2026-11-30"
     }
@@ -18866,15 +18880,15 @@
     {
       "label": "Wharton appraisal district — agency website",
       "url": "https://www.whartoncad.net/",
-      "source": "https://taad.org/resources/texas-cad-websites/",
+      "source": "https://whartoncad.net/property-search-information",
       "recordTypes": [
         "Property Records",
         "Property Appraisals"
       ],
       "destinationTier": 4,
       "jurisdiction": "Wharton County",
-      "status": "Public portal shell returned; search form not readable in automated inspection.",
-      "reviewStatus": "Agency endpoint checked; direct search form not verified",
+      "status": "District property search information page returned no readable content.",
+      "reviewStatus": "Source inspected; direct search verification pending",
       "access": "See agency for terms",
       "reviewedOn": "2026-11-30"
     }
