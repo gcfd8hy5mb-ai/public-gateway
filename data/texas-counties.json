@@ -217,12 +217,14 @@
     {
       "url": "https://www.tad.org/",
       "label": "Appraisal district",
-      "status": "pending",
-      "reviewStatus": "not independently reviewed",
+      "status": "County tax office explicitly links district homepage for property search and login; direct form not inspected.",
+      "reviewStatus": "Source inspected; direct official appraisal route remains pending",
       "recordTypes": [
         "Property Records",
         "Property Appraisals"
-      ]
+      ],
+      "source": "https://www.tarrantcountytx.gov/en/tax/property-tax/appraisal-district-contact-information.html",
+      "reviewedOn": "2026-11-30"
     },
     {
       "url": "https://comptroller.texas.gov/taxes/property-tax/county-directory/tarrant.php",
@@ -913,16 +915,16 @@
     {
       "label": "Denton — Appraisal search portal",
       "url": "https://www.dentoncad.com/property-search",
-      "source": "https://www.dentoncad.com/property-search-information",
+      "source": "https://www.dentoncad.com/pages/",
       "recordTypes": [
         "Property Records",
         "Property Appraisals"
       ],
       "destinationTier": 2,
       "jurisdiction": "Denton County",
-      "status": "Portal or referral identified; search interface not confirmed.",
-      "reviewStatus": "Destination opened; readable search form unavailable; verification pending",
-      "reviewedOn": "2026-11-27",
+      "status": "District advertises search; automated inspection returns unreadable portal shell.",
+      "reviewStatus": "Source inspected; direct official appraisal route remains pending",
+      "reviewedOn": "2026-11-30",
       "access": "See agency terms"
     }
   ],
@@ -9891,16 +9893,16 @@
     {
       "label": "Property search results interface",
       "url": "https://www.hopkinscad.org/results/",
-      "source": "https://www.hopkinscad.org/",
+      "source": "https://www.hopkinscad.org/results/",
       "recordTypes": [
         "Property Records",
         "Property Appraisals"
       ],
       "destinationTier": 2,
       "jurisdiction": "Hopkins County",
-      "status": "Search results interface identified; no query submitted.",
-      "reviewStatus": "Source reviewed; interactive search not tested",
-      "reviewedOn": "2026-11-26",
+      "status": "Third-party TaxNetUSA results page requires returning to search homepage; not verified as district-designated official search.",
+      "reviewStatus": "Source inspected; direct official appraisal route remains pending",
+      "reviewedOn": "2026-11-30",
       "access": "See agency terms"
     }
   ],
@@ -12407,16 +12409,17 @@
     {
       "label": "Lipscomb appraisal district — agency website",
       "url": "https://www.lipscombcad.com/",
-      "source": "https://taad.org/resources/texas-cad-websites/",
+      "source": "https://iswdataclient.azurewebsites.net/webIndex.aspx?dbkey=LIPSCOMBCAD&time=202610012111017",
       "recordTypes": [
         "Property Records",
         "Property Appraisals"
       ],
       "destinationTier": 4,
       "jurisdiction": "Lipscomb County",
-      "status": "Appraisal district website listed by Texas Association of Appraisal Districts; not a direct record search.",
-      "reviewStatus": "Association directory link identified; endpoint not independently tested",
-      "access": "See agency for terms"
+      "status": "District-branded vendor search form visible at timestamped URL; stable timestamp-free endpoint inaccessible; retain referral pending verification.",
+      "reviewStatus": "Source inspected; direct official appraisal route remains pending",
+      "access": "See agency for terms",
+      "reviewedOn": "2026-11-30"
     }
   ],
   "Live Oak": [
@@ -13178,16 +13181,17 @@
     {
       "label": "Maverick appraisal district — agency website",
       "url": "https://www.maverickcad.org/",
-      "source": "https://taad.org/resources/texas-cad-websites/",
+      "source": "https://esearch.co.maverick.tx.us/TermsOfUse",
       "recordTypes": [
         "Property Records",
         "Property Appraisals"
       ],
       "destinationTier": 4,
       "jurisdiction": "Maverick County",
-      "status": "Appraisal district website listed by Texas Association of Appraisal Districts; not a direct record search.",
-      "reviewStatus": "Association directory reference reviewed; destination not independently tested",
-      "access": "See agency for terms"
+      "status": "County tax search form found, but provider terms restrict commercial use and unauthorized linking; direct tax integration withheld. Appraisal-specific search not confirmed.",
+      "reviewStatus": "Source inspected; direct official appraisal route remains pending",
+      "access": "See agency for terms",
+      "reviewedOn": "2026-11-30"
     },
     {
       "label": "Maverick — Tax search",
@@ -15851,10 +15855,10 @@
       ],
       "destinationTier": 2,
       "jurisdiction": "Reeves County",
-      "status": "Published district service identified; individual queries not tested.",
-      "reviewStatus": "Agency advertises search; direct endpoint not confirmed",
+      "status": "District advertises property and map search; automated inspection returns unreadable portal shell.",
+      "reviewStatus": "Source inspected; direct official appraisal route remains pending",
       "access": "See agency terms",
-      "reviewedOn": "2026-11-27"
+      "reviewedOn": "2026-11-30"
     }
   ],
   "Refugio": [
@@ -17699,6 +17703,21 @@
       "reviewStatus": "Agency endpoint checked; direct search form not verified",
       "access": "See agency for terms",
       "reviewedOn": "2026-11-30"
+    },
+    {
+      "label": "Throckmorton — Appraisal search",
+      "url": "https://throckmortoncad.org/home",
+      "source": "https://throckmortoncad.org/home",
+      "recordTypes": [
+        "Property Records",
+        "Property Appraisals"
+      ],
+      "destinationTier": 1,
+      "jurisdiction": "Throckmorton County",
+      "status": "District-branded search form visible; individual queries not tested.",
+      "reviewStatus": "Published search form inspected; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms; commercial-use clearance not verified"
     }
   ],
   "Titus": [
@@ -17917,6 +17936,21 @@
       "reviewStatus": "Agency endpoint checked; direct search form not verified",
       "access": "See agency for terms",
       "reviewedOn": "2026-11-30"
+    },
+    {
+      "label": "Tom Green — Appraisal search",
+      "url": "https://iswdataclient.azurewebsites.net/webindex.aspx?dbkey=TOMGREENCAD",
+      "source": "https://iswdataclient.azurewebsites.net/webindex.aspx?dbkey=TOMGREENCAD",
+      "recordTypes": [
+        "Property Records",
+        "Property Appraisals"
+      ],
+      "destinationTier": 1,
+      "jurisdiction": "Tom Green County",
+      "status": "District-branded search form visible; individual queries not tested.",
+      "reviewStatus": "Published search form inspected; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms; commercial-use clearance not verified"
     }
   ],
   "Trinity": [
@@ -18321,11 +18355,11 @@
       "recordTypes": [
         "Property Records"
       ],
-      "status": "Online service or published records; coverage and fees may vary.",
+      "status": "Third-party TaxNetUSA results page requires returning to search homepage; not verified as district-designated official search.",
       "access": "See agency for terms and eligibility",
       "source": "https://www.vanzandtcad.org/results/",
-      "reviewStatus": "Official source identified in web research; interactive functionality not tested",
-      "reviewedOn": "2026-11-26"
+      "reviewStatus": "Source inspected; direct official appraisal route remains pending",
+      "reviewedOn": "2026-11-30"
     },
     {
       "label": "State Comptroller county tax contacts",
@@ -18694,16 +18728,16 @@
     {
       "label": "Washington appraisal district — agency website",
       "url": "https://www.washingtoncad.org/",
-      "source": "https://taad.org/resources/texas-cad-websites/",
+      "source": "https://esearch.washingtoncad.org/TermsOfUse",
       "recordTypes": [
         "Property Records",
         "Property Appraisals"
       ],
       "destinationTier": 4,
       "jurisdiction": "Washington County",
-      "status": "Endpoint inaccessible during automated inspection; retain referral pending browser verification.",
-      "reviewStatus": "Agency endpoint checked; direct search form not verified",
-      "access": "See agency for terms",
+      "status": "Agency referral retained; direct search withheld pending authorization.",
+      "reviewStatus": "Search form and terms inspected",
+      "access": "Provider terms restrict commercial use and unauthorized linking; approval needed before commercial integration.",
       "reviewedOn": "2026-11-30"
     }
   ],
@@ -19054,16 +19088,16 @@
     {
       "label": "Willacy appraisal district — agency website",
       "url": "https://www.willacycad.org/",
-      "source": "https://taad.org/resources/texas-cad-websites/",
+      "source": "https://esearch.willacycad.org/TermsOfUse",
       "recordTypes": [
         "Property Records",
         "Property Appraisals"
       ],
       "destinationTier": 4,
       "jurisdiction": "Willacy County",
-      "status": "Endpoint inaccessible during automated inspection; retain referral pending browser verification.",
-      "reviewStatus": "Agency endpoint checked; direct search form not verified",
-      "access": "See agency for terms",
+      "status": "Agency referral retained; direct search withheld pending authorization.",
+      "reviewStatus": "Search form and terms inspected",
+      "access": "Provider terms restrict commercial use and unauthorized linking; approval needed before commercial integration.",
       "reviewedOn": "2026-11-30"
     }
   ],
