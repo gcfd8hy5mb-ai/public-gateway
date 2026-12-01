@@ -2601,13 +2601,17 @@
       "label": "County clerk",
       "url": "https://www.co.baylor.tx.us/page/baylor.County.Clerk",
       "recordTypes": [
-        "Public Records"
+        "Public Records",
+        "Land and Deed Records",
+        "Foreclosure Records"
       ],
-      "status": "Agency or archive guidance; not a direct search.",
-      "access": "See agency for terms and eligibility",
+      "status": "County clerk contact and trustee sale notice; deed referral based on statutory recorder duty; no direct deed search confirmed.",
+      "access": "See agency terms",
       "source": "https://www.co.baylor.tx.us/page/baylor.County.Clerk",
-      "reviewStatus": "Source identified in web research; interactive functionality not tested",
-      "reviewedOn": "2026-11-26"
+      "reviewStatus": "Official county page inspected; no individual search or provider terms tested; recorder duty: https://tcss.legis.texas.gov/resources/LG/htm/LG.192.htm",
+      "reviewedOn": "2026-11-30",
+      "destinationTier": 4,
+      "jurisdiction": "Baylor County"
     },
     {
       "label": "Baylor appraisal district — agency website",
@@ -6211,6 +6215,21 @@
       "reviewStatus": "Official source identified in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-26",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.co.crockett.tx.us/page/crockett.CountyClerk",
+      "label": "Crockett — Property index referral and foreclosure notices",
+      "source": "https://www.co.crockett.tx.us/page/crockett.CountyClerk",
+      "recordTypes": [
+        "Land and Deed Records",
+        "Foreclosure Records"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Crockett County",
+      "status": "County clerk links iDocket property index and images and publishes trustee sale notices; vendor functionality not tested.",
+      "reviewStatus": "Official county page inspected; no individual search or provider terms tested",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
     }
   ],
   "Crosby": [
@@ -6532,13 +6551,16 @@
       "label": "County clerk certificate guidance",
       "url": "https://www.co.dawson.tx.us/page/dawson.County.Clerk",
       "recordTypes": [
-        "Vital Records"
+        "Vital Records",
+        "Land and Deed Records"
       ],
-      "status": "Agency or archive guidance; not necessarily direct search.",
-      "access": "See agency for terms and eligibility",
+      "status": "Clerk publishes recording fee guidance; contact office for deed copies.",
+      "access": "See agency terms",
       "source": "https://www.co.dawson.tx.us/page/dawson.County.Clerk",
-      "reviewStatus": "Source identified in web research; interactive functionality not tested",
-      "reviewedOn": "2026-11-26"
+      "reviewStatus": "Official county page inspected; no individual search or provider terms tested",
+      "reviewedOn": "2026-11-30",
+      "destinationTier": 4,
+      "jurisdiction": "Dawson County"
     },
     {
       "label": "District clerk",
@@ -7022,6 +7044,20 @@
       "reviewStatus": "Search interface identified in published source; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.dimmitcounty.org/government/departments/official_public_records-recording.php",
+      "label": "Dimmit — Official recording and online records guidance",
+      "source": "https://www.dimmitcounty.org/government/departments/official_public_records-recording.php",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Dimmit County",
+      "status": "County advertises online records entered since 2003; earlier records require manual office search; vendor not tested.",
+      "reviewStatus": "Official county page inspected; no individual search or provider terms tested",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
     }
   ],
   "Donley": [
@@ -7121,13 +7157,16 @@
       "label": "County clerk",
       "url": "https://www.co.duval.tx.us/page/duval.county-clerk",
       "recordTypes": [
-        "Public Records"
+        "Public Records",
+        "Land and Deed Records"
       ],
-      "status": "Official agency or archive guidance; not necessarily direct search.",
-      "access": "See agency for terms and eligibility",
+      "status": "Official clerk contact and filing fee link; deed referral based on statutory recorder duty; no direct search confirmed.",
+      "access": "See agency terms",
       "source": "https://www.co.duval.tx.us/page/duval.county-clerk",
-      "reviewStatus": "Source identified in web research; interactive functionality not tested",
-      "reviewedOn": "2026-11-26"
+      "reviewStatus": "Official county page inspected; no individual search or provider terms tested; recorder duty: https://tcss.legis.texas.gov/resources/LG/htm/LG.192.htm",
+      "reviewedOn": "2026-11-30",
+      "destinationTier": 4,
+      "jurisdiction": "Duval County"
     },
     {
       "label": "Duval appraisal district — agency website",
@@ -7383,13 +7422,16 @@
       "label": "County and district clerk contacts",
       "url": "https://www.co.edwards.tx.us/page/contact",
       "recordTypes": [
-        "Public Records"
+        "Public Records",
+        "Land and Deed Records"
       ],
-      "status": "Official agency guidance or linked services; not a direct search.",
-      "access": "See agency for terms and eligibility",
+      "status": "Official contact directory identifies county clerk; deed referral based on statutory recorder duty; no direct search confirmed.",
+      "access": "See agency terms",
       "source": "https://www.co.edwards.tx.us/page/contact",
-      "reviewStatus": "Source identified in web research; interactive functionality not tested",
-      "reviewedOn": "2026-11-26"
+      "reviewStatus": "Official county page inspected; no individual search or provider terms tested; recorder duty: https://tcss.legis.texas.gov/resources/LG/htm/LG.192.htm",
+      "reviewedOn": "2026-11-30",
+      "destinationTier": 4,
+      "jurisdiction": "Edwards County"
     },
     {
       "label": "Edwards appraisal district — agency website",
@@ -9751,13 +9793,17 @@
       "label": "County clerk",
       "url": "https://www.co.hansford.tx.us/page/county.clerk",
       "recordTypes": [
-        "Public Records"
+        "Public Records",
+        "Land and Deed Records",
+        "Foreclosure Records"
       ],
-      "status": "Official agency guidance or linked services; not a direct search.",
-      "access": "See agency for terms and eligibility",
+      "status": "Clerk contact and dated foreclosure notices; deed referral based on statutory recorder duty.",
+      "access": "See agency terms",
       "source": "https://www.co.hansford.tx.us/page/county.clerk",
-      "reviewStatus": "Official source identified in web research; interactive functionality not tested",
-      "reviewedOn": "2026-11-26"
+      "reviewStatus": "Official county page inspected; no individual search or provider terms tested; recorder duty: https://tcss.legis.texas.gov/resources/LG/htm/LG.192.htm",
+      "reviewedOn": "2026-11-30",
+      "destinationTier": 4,
+      "jurisdiction": "Hansford County"
     },
     {
       "label": "Hansford — Property search",
@@ -12348,13 +12394,16 @@
       "label": "County clerk contact and guidance",
       "url": "https://www.kenedycountytx.gov/page/kenedy.County.Clerk",
       "recordTypes": [
-        "Public Records"
+        "Public Records",
+        "Land and Deed Records"
       ],
-      "status": "Official agency guidance or linked services; not necessarily direct search.",
-      "access": "See agency for terms and eligibility",
+      "status": "Official clerk office contact; deed referral based on statutory recorder duty; no search confirmed.",
+      "access": "See agency terms",
       "source": "https://www.kenedycountytx.gov/page/kenedy.County.Clerk",
-      "reviewStatus": "Source identified in web research; interactive functionality not tested",
-      "reviewedOn": "2026-11-26"
+      "reviewStatus": "Official county page inspected; no individual search or provider terms tested; recorder duty: https://tcss.legis.texas.gov/resources/LG/htm/LG.192.htm",
+      "reviewedOn": "2026-11-30",
+      "destinationTier": 4,
+      "jurisdiction": "Kenedy County"
     },
     {
       "label": "Kenedy appraisal district — agency website",
@@ -16138,13 +16187,17 @@
       "label": "County clerk",
       "url": "https://www.co.oldham.tx.us/page/County.Clerk",
       "recordTypes": [
-        "Public Records"
+        "Public Records",
+        "Land and Deed Records",
+        "Foreclosure Records"
       ],
-      "status": "Official agency guidance or linked services; not a direct search.",
-      "access": "See agency for terms and eligibility",
+      "status": "Clerk publishes recorded conveyance guidance and foreclosure notice referral; no direct deed search confirmed.",
+      "access": "See agency terms",
       "source": "https://www.co.oldham.tx.us/page/County.Clerk",
-      "reviewStatus": "Official source identified in web research; interactive functionality not tested",
-      "reviewedOn": "2026-11-26"
+      "reviewStatus": "Official county page inspected; no individual search or provider terms tested",
+      "reviewedOn": "2026-11-30",
+      "destinationTier": 4,
+      "jurisdiction": "Oldham County"
     },
     {
       "label": "District clerk",
@@ -17543,13 +17596,16 @@
       "label": "County and district clerk",
       "url": "https://www.co.roberts.tx.us/page/roberts.County.Clerk",
       "recordTypes": [
-        "Public Records"
+        "Public Records",
+        "Land and Deed Records"
       ],
-      "status": "Official agency guidance or linked services; not a direct search.",
-      "access": "See agency for terms and eligibility",
+      "status": "Clerk publishes recording fee links; no direct search confirmed.",
+      "access": "See agency terms",
       "source": "https://www.co.roberts.tx.us/page/roberts.County.Clerk",
-      "reviewStatus": "Official source identified in web research; interactive functionality not tested",
-      "reviewedOn": "2026-11-26"
+      "reviewStatus": "Official county page inspected; no individual search or provider terms tested",
+      "reviewedOn": "2026-11-30",
+      "destinationTier": 4,
+      "jurisdiction": "Roberts County"
     },
     {
       "label": "Roberts appraisal district — agency website",
@@ -19956,13 +20012,17 @@
       "label": "County and district clerk",
       "url": "https://www.co.upton.tx.us/page/upton.County.Clerk",
       "recordTypes": [
-        "Court Records"
+        "Court Records",
+        "Land and Deed Records",
+        "Foreclosure Records"
       ],
-      "status": "Official agency guidance or linked services; not a direct search.",
-      "access": "See agency for terms and eligibility",
+      "status": "Clerk identifies official public records deputy, recording fees and dated foreclosure notices; court portal is not a deed search.",
+      "access": "See agency terms",
       "source": "https://www.co.upton.tx.us/page/upton.County.Clerk",
-      "reviewStatus": "Source identified in web research; interactive functionality not tested",
-      "reviewedOn": "2026-11-26"
+      "reviewStatus": "Official county page inspected; no individual search or provider terms tested",
+      "reviewedOn": "2026-11-30",
+      "destinationTier": 4,
+      "jurisdiction": "Upton County"
     },
     {
       "label": "Upton — Appraisal search",
@@ -20743,13 +20803,16 @@
       "label": "County clerk",
       "url": "https://www.wheelercounty.texas.gov/page/County.Clerk",
       "recordTypes": [
-        "Public Records"
+        "Public Records",
+        "Land and Deed Records"
       ],
-      "status": "Official agency guidance or linked services; not a direct search.",
-      "access": "See agency for terms and eligibility",
+      "status": "Clerk publishes recording fees and online records link; destination scope not tested.",
+      "access": "See agency terms",
       "source": "https://www.wheelercounty.texas.gov/page/County.Clerk",
-      "reviewStatus": "Official source identified in web research; interactive functionality not tested",
-      "reviewedOn": "2026-11-26"
+      "reviewStatus": "Official county page inspected; no individual search or provider terms tested",
+      "reviewedOn": "2026-11-30",
+      "destinationTier": 3,
+      "jurisdiction": "Wheeler County"
     },
     {
       "label": "District clerk and court activity reports",
