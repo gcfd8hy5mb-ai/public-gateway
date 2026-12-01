@@ -9242,6 +9242,20 @@
       "reviewStatus": "Published source or agency link identified; destination functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://maps.pandai.com/FreestoneCAD/",
+      "source": "https://felt.com/explore/freestone-county-texas",
+      "label": "Freestone — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Freestone County",
+      "status": "Third-party directory linked map with matching county title; agency linkage and rendering pending.",
+      "reviewStatus": "Published source inspected; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-12-01",
+      "access": "See provider terms"
     }
   ],
   "Frio": [
@@ -9406,6 +9420,20 @@
       "reviewStatus": "Published source or agency link identified; destination functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms; commercial use may require approval"
+    },
+    {
+      "url": "https://gis.bisclient.com/gainescad/",
+      "source": "https://gainescad.org/",
+      "label": "Gaines — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Gaines County",
+      "status": "Official district map link followed; interactive rendering not tested.",
+      "reviewStatus": "Published source inspected; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-12-01",
+      "access": "See provider terms"
     }
   ],
   "Galveston": [
@@ -9776,6 +9804,20 @@
       "reviewStatus": "Search page located in web research; interactive queries and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://maps.pandai.com/GlasscockCAD/",
+      "source": "https://glasscockcad.org/home/map",
+      "label": "Glasscock — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Glasscock County",
+      "status": "Official district map link followed; interactive rendering not tested.",
+      "reviewStatus": "Published source inspected; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-12-01",
+      "access": "See provider terms"
     }
   ],
   "Goliad": [
