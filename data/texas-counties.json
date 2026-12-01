@@ -10549,6 +10549,20 @@
       "reviewStatus": "Published source identified; recorder duty established by Texas Local Government Code Chapter 193 (https://tcss.legis.texas.gov/resources/LG/htm/LG.193.htm); individual record access not tested",
       "reviewedOn": "2026-11-30",
       "access": "Public agency referral; contact clerk for fees and access"
+    },
+    {
+      "url": "https://gis.bisclient.com/halecad/",
+      "source": "https://www.halecad.org/",
+      "label": "Hale — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Hale County",
+      "status": "District-published link followed; interactive rendering and parcel queries not tested.",
+      "reviewStatus": "Official district source and destination inspected; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-12-01",
+      "access": "See agency terms"
     }
   ],
   "Hall": [
@@ -11228,6 +11242,20 @@
       "reviewStatus": "Official published source reviewed; individual queries and terms not tested",
       "reviewedOn": "2026-11-30",
       "access": "See agency or provider terms"
+    },
+    {
+      "url": "https://maps.pandai.com/HaskellCAD/",
+      "source": "https://www.haskellcad.org/home/map",
+      "label": "Haskell — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Haskell County",
+      "status": "District-published link followed; interactive rendering and parcel queries not tested.",
+      "reviewStatus": "Official district source and destination inspected; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-12-01",
+      "access": "See agency terms"
     }
   ],
   "Hays": [
@@ -11387,6 +11415,20 @@
       "status": "Published service page identified; individual queries not tested.",
       "reviewStatus": "Official or district-branded page identified in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://maps.pandai.com/HemphillCAD/",
+      "source": "https://hemphillcad.org/home/map",
+      "label": "Hemphill — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Hemphill County",
+      "status": "District-published link followed; interactive rendering and parcel queries not tested.",
+      "reviewStatus": "Official district source and destination inspected; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-12-01",
       "access": "See agency terms"
     }
   ],
