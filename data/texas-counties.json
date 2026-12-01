@@ -5311,6 +5311,20 @@
       "reviewStatus": "Official source inspected; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-26",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://maps.pandai.com/ChildressCAD/",
+      "label": "Childress — Interactive GIS map",
+      "source": "https://www.childresscad.org/home/map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Childress County",
+      "status": "District-published link followed; matching map application title observed; rendering and parcel queries not tested.",
+      "reviewStatus": "Official district source and linked application title inspected; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-12-01",
+      "access": "See agency terms"
     }
   ],
   "Clay": [
@@ -6455,6 +6469,20 @@
       "status": "Published district service or guidance identified; individual queries and transactions not tested.",
       "reviewStatus": "Published source identified in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-26",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://maps.pandai.com/CottleCAD/",
+      "label": "Cottle — Interactive GIS map",
+      "source": "https://www.cottlecad.org/home/map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Cottle County",
+      "status": "District-published link followed; matching map application title observed; rendering and parcel queries not tested.",
+      "reviewStatus": "Official district source and linked application title inspected; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-12-01",
       "access": "See agency terms"
     }
   ],
