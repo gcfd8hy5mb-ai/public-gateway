@@ -9626,6 +9626,20 @@
       "reviewStatus": "Published official source inspected; individual queries and commercial-use clearance not verified",
       "reviewedOn": "2026-11-30",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/garzacad/",
+      "source": "https://garzacad.org/",
+      "label": "Garza — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Garza County",
+      "status": "District-published map link followed; interactive rendering and parcel queries not tested.",
+      "reviewStatus": "Official district source inspected; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-12-01",
+      "access": "See agency terms"
     }
   ],
   "Gillespie": [
@@ -9894,6 +9908,20 @@
       "reviewStatus": "Search page located in web research; interactive queries and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://maps.pandai.com/GoliadCAD/",
+      "source": "https://goliadcad.org/home/map",
+      "label": "Goliad — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Goliad County",
+      "status": "District-published map link followed; interactive rendering and parcel queries not tested.",
+      "reviewStatus": "Official district source inspected; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-12-01",
+      "access": "See agency terms"
     }
   ],
   "Gonzales": [
@@ -10041,6 +10069,20 @@
       "status": "Published service or service entry identified; individual queries and transactions not tested.",
       "reviewStatus": "Search page located in web research; interactive queries and terms audit pending",
       "reviewedOn": "2026-11-27",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/graycad/",
+      "source": "https://graycad.org/",
+      "label": "Gray — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Gray County",
+      "status": "District-published map link followed; interactive rendering and parcel queries not tested. District reports taxpayer portal technical difficulties; map impact unknown.",
+      "reviewStatus": "Official district source inspected; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-12-01",
       "access": "See agency terms"
     }
   ],
@@ -10317,6 +10359,20 @@
       "status": "County-branded property search form visible; individual queries not tested.",
       "reviewStatus": "Official published source inspected; individual queries and provider terms not tested",
       "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/grimescad/",
+      "source": "https://grimescad.org/",
+      "label": "Grimes — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Grimes County",
+      "status": "District-published map link followed; interactive rendering and parcel queries not tested.",
+      "reviewStatus": "Official district source inspected; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-12-01",
       "access": "See agency terms"
     }
   ],
@@ -10729,6 +10785,20 @@
       "reviewStatus": "Official or district-branded page identified in web research; interactive functionality and terms audit pending",
       "access": "See agency terms",
       "reviewedOn": "2026-11-27"
+    },
+    {
+      "url": "https://maps.pandai.com/HansfordCAD/",
+      "source": "https://hansfordcad.org/home/map",
+      "label": "Hansford — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Hansford County",
+      "status": "District-published map link followed; interactive rendering and parcel queries not tested.",
+      "reviewStatus": "Official district source inspected; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-12-01",
+      "access": "See agency terms"
     }
   ],
   "Hardeman": [
