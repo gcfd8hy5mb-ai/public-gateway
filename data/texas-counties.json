@@ -2781,6 +2781,20 @@
       "reviewStatus": "Destination opened; readable search form unavailable; verification pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://baylorcad.southwestdatasolutions.com/MainMap",
+      "label": "Baylor — Parcel map",
+      "source": "https://www.govdir.com/resource/tx-baylor-county-parcel-map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Baylor County",
+      "status": "Third-party directory identifies district map; endpoint opened but no readable content; agency linkage and rendering pending.",
+      "reviewStatus": "Research source identified; interactive functionality, agency attribution and terms audit pending",
+      "reviewedOn": "2026-12-01",
+      "access": "See provider terms"
     }
   ],
   "Bee": [
@@ -3344,6 +3358,20 @@
       "reviewStatus": "Automated endpoint inspection attempted; direct form not verified",
       "access": "See agency for terms",
       "reviewedOn": "2026-11-30"
+    },
+    {
+      "url": "https://www.arcgis.com/home/item.html?id=d5ac8ab39c7141c7b99c833cb9068c63",
+      "label": "Bowie — Public GIS web map",
+      "source": "https://www.arcgis.com/home/item.html?id=d5ac8ab39c7141c7b99c833cb9068c63",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Bowie County",
+      "status": "Published ArcGIS metadata describes Bowie and Miller County parcel layers; full county extent and rendering not verified.",
+      "reviewStatus": "Research source identified; interactive functionality, agency attribution and terms audit pending",
+      "reviewedOn": "2026-12-01",
+      "access": "See provider terms"
     }
   ],
   "Brazoria": [
@@ -6278,6 +6306,20 @@
       "reviewStatus": "Published source identified in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-26",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.cookecad.org/maps",
+      "label": "Cooke — Appraisal district maps",
+      "source": "https://www.gisfinder.com/resource/tx-cooke-county-parcel-map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Cooke County",
+      "status": "District-domain portal opened but no readable content; interactive functionality pending.",
+      "reviewStatus": "Research source identified; interactive functionality, agency attribution and terms audit pending",
+      "reviewedOn": "2026-12-01",
+      "access": "See provider terms"
     }
   ],
   "Coryell": [
