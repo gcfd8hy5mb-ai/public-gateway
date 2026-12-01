@@ -8362,6 +8362,20 @@
       "reviewStatus": "Published source inspected; individual queries and commercial-use clearance not verified",
       "reviewedOn": "2026-11-30",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.arcgis.com/apps/mapviewer/index.html?webmap=995e13ee054d49c9b5490f7b1f4f2b11",
+      "label": "Erath — Published GIS map",
+      "source": "https://mappull.zanevan.com/maps/texas/erath-central-appraisal-district",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Erath County",
+      "status": "Third-party GIS directory links to map application; agency attribution and interactive rendering not independently verified.",
+      "reviewStatus": "Published directory link followed; agency attribution, interactive functionality and terms audit pending",
+      "reviewedOn": "2026-12-01",
+      "access": "See provider terms"
     }
   ],
   "Falls": [
@@ -8536,6 +8550,20 @@
       "reviewStatus": "Agency endpoint checked; direct search form not verified",
       "access": "See agency for terms",
       "reviewedOn": "2026-11-30"
+    },
+    {
+      "url": "https://gis.bisclient.com/fannincad/",
+      "label": "Fannin — Published GIS map",
+      "source": "https://felt.com/explore/fannin-county-texas",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Fannin County",
+      "status": "Third-party GIS directory links to map application; agency attribution and interactive rendering not independently verified.",
+      "reviewStatus": "Published directory link followed; agency attribution, interactive functionality and terms audit pending",
+      "reviewedOn": "2026-12-01",
+      "access": "See provider terms"
     }
   ],
   "Fayette": [
