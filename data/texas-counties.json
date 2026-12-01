@@ -2220,6 +2220,20 @@
       "reviewStatus": "Search interface identified in published source; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://archercad.org/home/map",
+      "label": "Archer — Interactive GIS map",
+      "source": "https://archercad.org/",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Archer County",
+      "status": "District-linked map destination; interactive rendering not verified.",
+      "reviewStatus": "Official district link followed; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
     }
   ],
   "Armstrong": [
@@ -2436,6 +2450,20 @@
       "reviewStatus": "Source page inspected; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-26",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/austincad/",
+      "label": "Austin — Interactive GIS map",
+      "source": "https://austincad.org/",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Austin County",
+      "status": "District-linked map destination; interactive rendering not verified.",
+      "reviewStatus": "Official district link followed; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
     }
   ],
   "Bailey": [
@@ -2499,6 +2527,20 @@
       "status": "Published district search interface identified; individual queries not tested.",
       "reviewStatus": "District-branded search page indexed in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/baileycad/",
+      "label": "Bailey — Interactive GIS map",
+      "source": "https://bailey-cad.org/",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Bailey County",
+      "status": "District-linked map destination; interactive rendering not verified.",
+      "reviewStatus": "Official district link followed; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-11-30",
       "access": "See agency terms"
     }
   ],
@@ -4280,6 +4322,20 @@
       "status": "Published district service or search page identified; individual queries and transactions not tested.",
       "reviewStatus": "Official source identified in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-26",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/calhouncad/",
+      "label": "Calhoun — Interactive GIS map",
+      "source": "https://calhouncad.org/",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Calhoun County",
+      "status": "District-linked map destination; interactive rendering not verified.",
+      "reviewStatus": "Official district link followed; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-11-30",
       "access": "See agency terms"
     }
   ],
@@ -6093,6 +6149,20 @@
       "status": "Published district service or guidance identified; individual queries and transactions not tested.",
       "reviewStatus": "Published source identified in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-26",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/conchocad/",
+      "label": "Concho — Interactive GIS map",
+      "source": "https://conchocad.org/",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Concho County",
+      "status": "District-linked map destination; interactive rendering not verified.",
+      "reviewStatus": "Official district link followed; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-11-30",
       "access": "See agency terms"
     }
   ],
