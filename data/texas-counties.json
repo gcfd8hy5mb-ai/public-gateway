@@ -15434,6 +15434,20 @@
       "reviewStatus": "Published source reviewed; interactive audit pending",
       "reviewedOn": "2026-11-26",
       "access": "See agency terms; use official service directly"
+    },
+    {
+      "url": "https://lubbockcad.org/Maps",
+      "source": "https://lubbockcad.org/",
+      "label": "Lubbock — Property maps and GIS downloads",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Lubbock County",
+      "status": "Official district map directory inspected; includes 2026 GIS geodatabase and shapefile listings and individual map files. Downloads not tested.",
+      "reviewStatus": "Official district source and map directory reviewed; individual files and terms audit pending",
+      "reviewedOn": "2026-12-01",
+      "access": "See agency terms"
     }
   ],
   "Lynn": [
