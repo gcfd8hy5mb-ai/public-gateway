@@ -546,6 +546,20 @@
       "reviewStatus": "Source reviewed; interactive search not tested",
       "reviewedOn": "2026-11-26",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://bexar.trueautomation.com/mapSearch/?cid=110",
+      "label": "Bexar — Interactive parcel search",
+      "source": "https://bcad.org/search-site/",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Bexar County",
+      "status": "Published mapping resource; interactive queries not tested.",
+      "reviewStatus": "Official or district published source identified; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
     }
   ],
   "Travis": [
@@ -1852,6 +1866,20 @@
       "jurisdiction": "Anderson County",
       "status": "Official county instructions link tax search; destination timed out.",
       "reviewStatus": "Published source reviewed; individual queries not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://www.andersoncad.net/Home/",
+      "label": "Anderson — Appraisal portal with map access",
+      "source": "https://www.andersoncad.net/Home/",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Anderson County",
+      "status": "Published mapping resource; interactive queries not tested.",
+      "reviewStatus": "Official or district published source identified; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-30",
       "access": "See agency terms"
     }
@@ -3271,6 +3299,20 @@
       "reviewStatus": "Official source link reviewed; endpoint and terms audit pending",
       "reviewedOn": "2026-11-26",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://brazoriacad.org/public-gis-and-property-data-downloads/",
+      "label": "Brazoria — GIS data downloads",
+      "source": "https://brazoriacad.org/public-gis-and-property-data-downloads/",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Brazoria County",
+      "status": "Published mapping resource; interactive queries not tested.",
+      "reviewStatus": "Official or district published source identified; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
     }
   ],
   "Brazos": [
@@ -3359,6 +3401,20 @@
       "jurisdiction": "Brazos County",
       "status": "Official county tax office links payment service and tax rate documentation; individual search not tested.",
       "reviewStatus": "Published source reviewed; individual queries not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://brazoscad.org/tax-information/gis/",
+      "label": "Brazos — GIS data and map books",
+      "source": "https://brazoscad.org/tax-information/gis/",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Brazos County",
+      "status": "Published mapping resource; interactive queries not tested.",
+      "reviewStatus": "Official or district published source identified; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-30",
       "access": "See agency terms"
     }
@@ -3732,6 +3788,20 @@
       "reviewStatus": "Published source reviewed; individual queries not tested",
       "reviewedOn": "2026-11-30",
       "access": "BIS commercial-use and linking restrictions; see https://esearch.burlesoncountytax.org/TermsOfUse"
+    },
+    {
+      "url": "https://burlesonappraisal.com/",
+      "label": "Burleson — Appraisal district map access",
+      "source": "https://burlesonappraisal.com/",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Burleson County",
+      "status": "Published mapping resource; interactive queries not tested.",
+      "reviewStatus": "Official or district published source identified; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
     }
   ],
   "Burnet": [
