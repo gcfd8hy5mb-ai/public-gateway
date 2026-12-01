@@ -1958,6 +1958,20 @@
       "reviewStatus": "District-branded search page indexed in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/andrewscad/",
+      "label": "Andrews — Interactive GIS map",
+      "source": "https://andrewscad.org/",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Andrews County",
+      "status": "Officially published map destination; interactive rendering and individual queries not tested.",
+      "reviewStatus": "Agency source inspected; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
     }
   ],
   "Angelina": [
@@ -2116,6 +2130,20 @@
       "status": "Published district search interface identified; individual queries not tested.",
       "reviewStatus": "District-branded search page indexed in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/aransascad/",
+      "label": "Aransas — Interactive GIS map",
+      "source": "https://aransascad.org/",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Aransas County",
+      "status": "Officially published map destination; interactive rendering and individual queries not tested.",
+      "reviewStatus": "Agency source inspected; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-11-30",
       "access": "See agency terms"
     }
   ],
@@ -2601,6 +2629,20 @@
       "reviewStatus": "Published source reviewed; individual queries not tested",
       "reviewedOn": "2026-11-30",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://maps.co.bastrop.tx.us/",
+      "label": "Bastrop — Interactive GIS map",
+      "source": "https://www.bastropcounty.gov/page/co.maps",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Bastrop County",
+      "status": "Officially published map destination; interactive rendering and individual queries not tested.",
+      "reviewStatus": "Agency source inspected; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
     }
   ],
   "Baylor": [
@@ -2732,6 +2774,20 @@
       "status": "Published district search interface identified; individual queries not tested.",
       "reviewStatus": "District-branded search page indexed in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/beecad/",
+      "label": "Bee — Interactive GIS map",
+      "source": "https://beecad.org/",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Bee County",
+      "status": "Officially published map destination; interactive rendering and individual queries not tested.",
+      "reviewStatus": "Agency source inspected; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-11-30",
       "access": "See agency terms"
     }
   ],
@@ -2901,6 +2957,20 @@
       "status": "District-branded search page indexed; individual queries not tested.",
       "reviewStatus": "Search page identified in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/blancocad/",
+      "label": "Blanco — Interactive GIS map",
+      "source": "https://blancocad.com/",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Blanco County",
+      "status": "Officially published map destination; interactive rendering and individual queries not tested.",
+      "reviewStatus": "Agency source inspected; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-11-30",
       "access": "See agency terms"
     }
   ],
@@ -4640,6 +4710,20 @@
       "reviewStatus": "Official agency source inspected; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-26",
       "access": "See agency terms; account may be required"
+    },
+    {
+      "url": "https://gis.bisclient.com/casscad/",
+      "label": "Cass — Interactive GIS map",
+      "source": "https://casscad.org/",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Cass County",
+      "status": "Officially published map destination; interactive rendering and individual queries not tested.",
+      "reviewStatus": "Agency source inspected; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
     }
   ],
   "Castro": [
@@ -4930,6 +5014,20 @@
       "status": "Published district service or search page identified; individual queries and transactions not tested.",
       "reviewStatus": "Official source inspected; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-26",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/cherokeecad/",
+      "label": "Cherokee — Interactive GIS map",
+      "source": "https://cherokeecad.com/",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Cherokee County",
+      "status": "Officially published map destination; interactive rendering and individual queries not tested.",
+      "reviewStatus": "Agency source inspected; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-11-30",
       "access": "See agency terms"
     }
   ],
