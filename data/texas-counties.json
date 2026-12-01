@@ -8071,6 +8071,20 @@
       "reviewStatus": "Search page located in web research; interactive queries and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.co.floyd.tx.us/page/floyd.County.Clerk",
+      "label": "Floyd — County clerk records referral",
+      "source": "https://www.co.floyd.tx.us/page/floyd.County.Clerk",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Floyd County",
+      "status": "County clerk referral; deed search functionality not verified.",
+      "reviewStatus": "Published source identified; recorder duty established by Texas Local Government Code Chapter 193 (https://tcss.legis.texas.gov/resources/LG/htm/LG.193.htm); individual record access not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency referral; contact clerk for fees and access"
     }
   ],
   "Foard": [
@@ -9583,6 +9597,20 @@
       "reviewStatus": "Official or district-branded page identified in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.sos.state.tx.us/elections/voter/clerks.shtml",
+      "label": "Hale — State county clerk contact directory",
+      "source": "https://www.sos.state.tx.us/elections/voter/clerks.shtml",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Hale County",
+      "status": "State county clerk directory; locate the county clerk and request deed access. Not a deed search.",
+      "reviewStatus": "Published source identified; recorder duty established by Texas Local Government Code Chapter 193 (https://tcss.legis.texas.gov/resources/LG/htm/LG.193.htm); individual record access not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency referral; contact clerk for fees and access"
     }
   ],
   "Hall": [
@@ -11434,6 +11462,20 @@
       "reviewStatus": "Official or district-branded page identified in web research; interactive functionality and terms audit pending",
       "access": "See agency terms",
       "reviewedOn": "2026-11-27"
+    },
+    {
+      "url": "https://www.sos.state.tx.us/elections/voter/clerks.shtml",
+      "label": "Jack — State county clerk contact directory",
+      "source": "https://www.sos.state.tx.us/elections/voter/clerks.shtml",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Jack County",
+      "status": "State county clerk directory; locate the county clerk and request deed access. Not a deed search.",
+      "reviewStatus": "Published source identified; recorder duty established by Texas Local Government Code Chapter 193 (https://tcss.legis.texas.gov/resources/LG/htm/LG.193.htm); individual record access not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency referral; contact clerk for fees and access"
     }
   ],
   "Jackson": [
@@ -12511,6 +12553,20 @@
       "reviewStatus": "Source indexed in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.sos.state.tx.us/elections/voter/clerks.shtml",
+      "label": "Kent — State county clerk contact directory",
+      "source": "https://www.sos.state.tx.us/elections/voter/clerks.shtml",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Kent County",
+      "status": "State county clerk directory; locate the county clerk and request deed access. Not a deed search.",
+      "reviewStatus": "Published source identified; recorder duty established by Texas Local Government Code Chapter 193 (https://tcss.legis.texas.gov/resources/LG/htm/LG.193.htm); individual record access not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency referral; contact clerk for fees and access"
     }
   ],
   "Kerr": [
@@ -13024,6 +13080,20 @@
       "reviewStatus": "Source indexed in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.sos.state.tx.us/elections/voter/clerks.shtml",
+      "label": "Knox — State county clerk contact directory",
+      "source": "https://www.sos.state.tx.us/elections/voter/clerks.shtml",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Knox County",
+      "status": "State county clerk directory; locate the county clerk and request deed access. Not a deed search.",
+      "reviewStatus": "Published source identified; recorder duty established by Texas Local Government Code Chapter 193 (https://tcss.legis.texas.gov/resources/LG/htm/LG.193.htm); individual record access not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency referral; contact clerk for fees and access"
     }
   ],
   "La Salle": [
@@ -14338,6 +14408,20 @@
       "reviewStatus": "Published search form inspected; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-30",
       "access": "See agency terms; commercial-use clearance not verified"
+    },
+    {
+      "url": "https://www.sos.state.tx.us/elections/voter/clerks.shtml",
+      "label": "Martin — State county clerk contact directory",
+      "source": "https://www.sos.state.tx.us/elections/voter/clerks.shtml",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Martin County",
+      "status": "State county clerk directory; locate the county clerk and request deed access. Not a deed search.",
+      "reviewStatus": "Published source identified; recorder duty established by Texas Local Government Code Chapter 193 (https://tcss.legis.texas.gov/resources/LG/htm/LG.193.htm); individual record access not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency referral; contact clerk for fees and access"
     }
   ],
   "Mason": [
@@ -14415,6 +14499,20 @@
       "reviewStatus": "Official district source reviewed; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-30",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.sos.state.tx.us/elections/voter/clerks.shtml",
+      "label": "Mason — State county clerk contact directory",
+      "source": "https://www.sos.state.tx.us/elections/voter/clerks.shtml",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Mason County",
+      "status": "State county clerk directory; locate the county clerk and request deed access. Not a deed search.",
+      "reviewStatus": "Published source identified; recorder duty established by Texas Local Government Code Chapter 193 (https://tcss.legis.texas.gov/resources/LG/htm/LG.193.htm); individual record access not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency referral; contact clerk for fees and access"
     }
   ],
   "Matagorda": [
@@ -15508,13 +15606,16 @@
       "url": "https://newtools.cira.state.tx.us/page/morris.County.Clerk",
       "recordTypes": [
         "Court Records",
-        "Foreclosure Records"
+        "Foreclosure Records",
+        "Land and Deed Records"
       ],
-      "status": "Official agency guidance and linked services; not necessarily a direct search.",
-      "access": "See agency for terms and eligibility",
+      "status": "County clerk referral; deed search functionality not verified.",
+      "access": "Public agency referral; contact clerk for fees and access",
       "source": "https://newtools.cira.state.tx.us/page/morris.County.Clerk",
-      "reviewStatus": "Official source identified in web research; interactive functionality not tested",
-      "reviewedOn": "2026-11-26"
+      "reviewStatus": "Published source identified; recorder duty established by Texas Local Government Code Chapter 193 (https://tcss.legis.texas.gov/resources/LG/htm/LG.193.htm); individual record access not tested",
+      "reviewedOn": "2026-11-30",
+      "destinationTier": 4,
+      "jurisdiction": "Morris County"
     },
     {
       "label": "Appraisal data and records",
@@ -15632,6 +15733,20 @@
       "reviewStatus": "Page identified in web search results; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.sos.state.tx.us/elections/voter/clerks.shtml",
+      "label": "Motley — State county clerk contact directory",
+      "source": "https://www.sos.state.tx.us/elections/voter/clerks.shtml",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Motley County",
+      "status": "State county clerk directory; locate the county clerk and request deed access. Not a deed search.",
+      "reviewStatus": "Published source identified; recorder duty established by Texas Local Government Code Chapter 193 (https://tcss.legis.texas.gov/resources/LG/htm/LG.193.htm); individual record access not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency referral; contact clerk for fees and access"
     }
   ],
   "Nacogdoches": [
@@ -16701,6 +16816,20 @@
       "reviewStatus": "Page identified in web search results; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.sos.state.tx.us/elections/voter/clerks.shtml",
+      "label": "Parmer — State county clerk contact directory",
+      "source": "https://www.sos.state.tx.us/elections/voter/clerks.shtml",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Parmer County",
+      "status": "State county clerk directory; locate the county clerk and request deed access. Not a deed search.",
+      "reviewStatus": "Published source identified; recorder duty established by Texas Local Government Code Chapter 193 (https://tcss.legis.texas.gov/resources/LG/htm/LG.193.htm); individual record access not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency referral; contact clerk for fees and access"
     }
   ],
   "Pecos": [
@@ -16962,13 +17091,16 @@
       "label": "County clerk",
       "url": "https://www.co.presidio.tx.us/page/presidio.County.Clerk",
       "recordTypes": [
-        "Assumed Business Names"
+        "Assumed Business Names",
+        "Land and Deed Records"
       ],
-      "status": "Official agency guidance or linked services; not a direct search.",
-      "access": "See agency for terms and eligibility",
+      "status": "County clerk referral; deed search functionality not verified.",
+      "access": "Public agency referral; contact clerk for fees and access",
       "source": "https://www.co.presidio.tx.us/page/presidio.County.Clerk",
-      "reviewStatus": "Source identified in web research; interactive functionality not tested",
-      "reviewedOn": "2026-11-26"
+      "reviewStatus": "Published source identified; recorder duty established by Texas Local Government Code Chapter 193 (https://tcss.legis.texas.gov/resources/LG/htm/LG.193.htm); individual record access not tested",
+      "reviewedOn": "2026-11-30",
+      "destinationTier": 4,
+      "jurisdiction": "Presidio County"
     },
     {
       "label": "Presidio appraisal district — agency website",
@@ -17327,6 +17459,20 @@
       "reviewStatus": "Page identified in web search results; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.sos.state.tx.us/elections/voter/clerks.shtml",
+      "label": "Real — State county clerk contact directory",
+      "source": "https://www.sos.state.tx.us/elections/voter/clerks.shtml",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Real County",
+      "status": "State county clerk directory; locate the county clerk and request deed access. Not a deed search.",
+      "reviewStatus": "Published source identified; recorder duty established by Texas Local Government Code Chapter 193 (https://tcss.legis.texas.gov/resources/LG/htm/LG.193.htm); individual record access not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency referral; contact clerk for fees and access"
     }
   ],
   "Red River": [
@@ -18524,6 +18670,20 @@
       "reviewStatus": "Search page identified in published source; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.shackelfordcounty.org/page/shackelford.county.clerk",
+      "label": "Shackelford — County clerk records referral",
+      "source": "https://www.shackelfordcounty.org/page/shackelford.county.clerk",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Shackelford County",
+      "status": "County clerk referral; deed search functionality not verified.",
+      "reviewStatus": "Published source identified; recorder duty established by Texas Local Government Code Chapter 193 (https://tcss.legis.texas.gov/resources/LG/htm/LG.193.htm); individual record access not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency referral; contact clerk for fees and access"
     }
   ],
   "Shelby": [
@@ -18656,6 +18816,20 @@
       "reviewStatus": "Search interface identified in published source; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-28",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.sos.state.tx.us/elections/voter/clerks.shtml",
+      "label": "Sherman — State county clerk contact directory",
+      "source": "https://www.sos.state.tx.us/elections/voter/clerks.shtml",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Sherman County",
+      "status": "State county clerk directory; locate the county clerk and request deed access. Not a deed search.",
+      "reviewStatus": "Published source identified; recorder duty established by Texas Local Government Code Chapter 193 (https://tcss.legis.texas.gov/resources/LG/htm/LG.193.htm); individual record access not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency referral; contact clerk for fees and access"
     }
   ],
   "Smith": [
@@ -18974,6 +19148,20 @@
       "reviewStatus": "Agency endpoint checked; direct search form not verified",
       "access": "See agency for terms",
       "reviewedOn": "2026-11-30"
+    },
+    {
+      "url": "https://www.sos.state.tx.us/elections/voter/clerks.shtml",
+      "label": "Stephens — State county clerk contact directory",
+      "source": "https://www.sos.state.tx.us/elections/voter/clerks.shtml",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Stephens County",
+      "status": "State county clerk directory; locate the county clerk and request deed access. Not a deed search.",
+      "reviewStatus": "Published source identified; recorder duty established by Texas Local Government Code Chapter 193 (https://tcss.legis.texas.gov/resources/LG/htm/LG.193.htm); individual record access not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency referral; contact clerk for fees and access"
     }
   ],
   "Sterling": [
@@ -19024,6 +19212,20 @@
       "reviewStatus": "Search interface identified in web index; interactive functionality and terms audit pending",
       "access": "See agency terms; no automated collection authorized",
       "reviewedOn": "2026-11-27"
+    },
+    {
+      "url": "https://www.sos.state.tx.us/elections/voter/clerks.shtml",
+      "label": "Sterling — State county clerk contact directory",
+      "source": "https://www.sos.state.tx.us/elections/voter/clerks.shtml",
+      "recordTypes": [
+        "Land and Deed Records"
+      ],
+      "destinationTier": 4,
+      "jurisdiction": "Sterling County",
+      "status": "State county clerk directory; locate the county clerk and request deed access. Not a deed search.",
+      "reviewStatus": "Published source identified; recorder duty established by Texas Local Government Code Chapter 193 (https://tcss.legis.texas.gov/resources/LG/htm/LG.193.htm); individual record access not tested",
+      "reviewedOn": "2026-11-30",
+      "access": "Public agency referral; contact clerk for fees and access"
     }
   ],
   "Stonewall": [
@@ -21290,13 +21492,16 @@
       "label": "County clerk",
       "url": "https://www.co.winkler.tx.us/193/County-Clerk",
       "recordTypes": [
-        "Vital Records"
+        "Vital Records",
+        "Land and Deed Records"
       ],
-      "status": "Official agency guidance or linked services; not a direct search.",
-      "access": "See agency for terms and eligibility",
+      "status": "County clerk referral; deed search functionality not verified.",
+      "access": "Public agency referral; contact clerk for fees and access",
       "source": "https://www.co.winkler.tx.us/193/County-Clerk",
-      "reviewStatus": "Source identified in web research; interactive functionality not tested",
-      "reviewedOn": "2026-11-26"
+      "reviewStatus": "Published source identified; recorder duty established by Texas Local Government Code Chapter 193 (https://tcss.legis.texas.gov/resources/LG/htm/LG.193.htm); individual record access not tested",
+      "reviewedOn": "2026-11-30",
+      "destinationTier": 4,
+      "jurisdiction": "Winkler County"
     },
     {
       "label": "Winkler — Appraisal search",
