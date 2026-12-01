@@ -15606,6 +15606,20 @@
       "reviewStatus": "Search interface identified in published source; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/madisoncad/",
+      "source": "https://madisoncad.org/",
+      "label": "Madison — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Madison County",
+      "status": "District-published link followed; interactive rendering and parcel queries not tested.",
+      "reviewStatus": "Official district source and destination inspected; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-12-01",
+      "access": "See agency terms"
     }
   ],
   "Marion": [
@@ -15752,6 +15766,20 @@
       "reviewStatus": "Published source identified; recorder duty established by Texas Local Government Code Chapter 193 (https://tcss.legis.texas.gov/resources/LG/htm/LG.193.htm); individual record access not tested",
       "reviewedOn": "2026-11-30",
       "access": "Public agency referral; contact clerk for fees and access"
+    },
+    {
+      "url": "https://maps.pandai.com/MartinCAD/",
+      "source": "https://www.martincad.org/home/map",
+      "label": "Martin — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Martin County",
+      "status": "District-published link followed; interactive rendering and parcel queries not tested.",
+      "reviewStatus": "Official district source and destination inspected; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-12-01",
+      "access": "See agency terms"
     }
   ],
   "Mason": [
@@ -15843,6 +15871,20 @@
       "reviewStatus": "Published source identified; recorder duty established by Texas Local Government Code Chapter 193 (https://tcss.legis.texas.gov/resources/LG/htm/LG.193.htm); individual record access not tested",
       "reviewedOn": "2026-11-30",
       "access": "Public agency referral; contact clerk for fees and access"
+    },
+    {
+      "url": "https://gis.bisclient.com/masoncad/",
+      "source": "https://masoncad.org/",
+      "label": "Mason — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Mason County",
+      "status": "District-published link followed; interactive rendering and parcel queries not tested.",
+      "reviewStatus": "Official district source and destination inspected; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-12-01",
+      "access": "See agency terms"
     }
   ],
   "Matagorda": [
