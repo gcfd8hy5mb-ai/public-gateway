@@ -21984,6 +21984,20 @@
       "reviewStatus": "Search interface identified in web index; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms; no automated collection authorized"
+    },
+    {
+      "url": "https://gis.bisclient.com/uvaldecad/",
+      "source": "https://uvaldecad.org/",
+      "label": "Uvalde — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Uvalde County",
+      "status": "District-published map link followed; application response received without readable map content.",
+      "reviewStatus": "Official district source reviewed; interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-01",
+      "access": "See agency terms"
     }
   ],
   "Val Verde": [
