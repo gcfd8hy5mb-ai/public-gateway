@@ -21866,6 +21866,20 @@
       "reviewStatus": "Search page identified; interactive audit and terms review pending",
       "reviewedOn": "2026-11-26",
       "access": "See agency terms; no automated record retrieval"
+    },
+    {
+      "url": "https://gis.bisclient.com/upshurcad/",
+      "source": "https://upshur-cad.org/",
+      "label": "Upshur — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Upshur County",
+      "status": "District-published map link followed; application response received without readable map content.",
+      "reviewStatus": "Official district source reviewed; interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-01",
+      "access": "See agency terms"
     }
   ],
   "Upton": [
@@ -23491,6 +23505,20 @@
       "reviewStatus": "Source indexed in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/yoakumcad/",
+      "source": "https://yoakumcad.org/",
+      "label": "Yoakum — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Yoakum County",
+      "status": "District-published map link followed; application response received without readable map content.",
+      "reviewStatus": "Official district source reviewed; interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-01",
+      "access": "See agency terms"
     }
   ],
   "Young": [
@@ -23751,6 +23779,20 @@
       "status": "Published service page identified; individual queries not tested.",
       "reviewStatus": "Source indexed in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/zavalacad/",
+      "source": "https://zavalacad.com/",
+      "label": "Zavala — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Zavala County",
+      "status": "District-published map link followed; application response received without readable map content.",
+      "reviewStatus": "Official district source reviewed; interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-01",
       "access": "See agency terms"
     }
   ]
