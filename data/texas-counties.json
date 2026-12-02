@@ -16717,6 +16717,20 @@
       "reviewStatus": "Search interface identified in published source; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-28",
       "access": "Commercial use requires provider approval; see agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/millscad/",
+      "source": "https://millscad.org/",
+      "label": "Mills — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Mills County",
+      "status": "Official district map destination identified and reached; interactive rendering and parcel queries not tested.",
+      "reviewStatus": "Official district source and destination reviewed; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-12-01",
+      "access": "See agency terms"
     }
   ],
   "Mitchell": [
@@ -16920,6 +16934,20 @@
       "reviewStatus": "Public search page identified in web results; interactive audit pending",
       "reviewedOn": "2026-11-26",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://mcad-tx.org/maps",
+      "source": "https://mcad-tx.org/maps",
+      "label": "Montgomery — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Montgomery County",
+      "status": "Official district map destination identified and reached; interactive rendering and parcel queries not tested.",
+      "reviewStatus": "Official district source and destination reviewed; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-12-01",
+      "access": "See agency terms"
     }
   ],
   "Moore": [
@@ -17096,6 +17124,20 @@
       "status": "Published page located; individual searches not tested.",
       "reviewStatus": "Page identified in web search results; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://maps.pandai.com/MorrisCAD/",
+      "source": "https://www.morriscad.com/home/map",
+      "label": "Morris — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Morris County",
+      "status": "Official district map destination identified and reached; interactive rendering and parcel queries not tested.",
+      "reviewStatus": "Official district source and destination reviewed; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-12-01",
       "access": "See agency terms"
     }
   ],
