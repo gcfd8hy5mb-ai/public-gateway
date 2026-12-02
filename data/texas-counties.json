@@ -17331,6 +17331,20 @@
       "reviewStatus": "Published source reviewed; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-26",
       "access": "See agency terms; use official service directly"
+    },
+    {
+      "url": "https://experience.arcgis.com/experience/214087e6d2be4a82afeecefbe34d638c",
+      "source": "https://nacocad.org/",
+      "label": "Nacogdoches — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Nacogdoches County",
+      "status": "District-published link followed; interactive rendering and parcel queries not tested.",
+      "reviewStatus": "Official district source and destination reviewed; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-12-01",
+      "access": "See agency terms"
     }
   ],
   "Navarro": [
@@ -17512,6 +17526,20 @@
       "status": "Published page located; individual searches not tested.",
       "reviewStatus": "Page identified in web search results; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/newtoncad/",
+      "source": "https://newtoncad.org/",
+      "label": "Newton — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Newton County",
+      "status": "District-published link followed; interactive rendering and parcel queries not tested.",
+      "reviewStatus": "Official district source and destination reviewed; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-12-01",
       "access": "See agency terms"
     }
   ],
@@ -17744,6 +17772,20 @@
       "reviewStatus": "Page identified in web search results; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/ochiltreecad/",
+      "source": "https://ochiltreecad.org/",
+      "label": "Ochiltree — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Ochiltree County",
+      "status": "District-published link followed; interactive rendering and parcel queries not tested.",
+      "reviewStatus": "Official district source and destination reviewed; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-12-01",
+      "access": "See agency terms"
     }
   ],
   "Oldham": [
@@ -17823,6 +17865,20 @@
       "status": "Published page located; individual searches not tested.",
       "reviewStatus": "Page identified in web search results; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/oldhamcad/",
+      "source": "https://oldhamcad.org/",
+      "label": "Oldham — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Oldham County",
+      "status": "District-published link followed; interactive rendering and parcel queries not tested.",
+      "reviewStatus": "Official district source and destination reviewed; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-12-01",
       "access": "See agency terms"
     }
   ],
