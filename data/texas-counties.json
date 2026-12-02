@@ -20041,6 +20041,20 @@
       "reviewStatus": "Page identified in web search results; interactive functionality and terms audit pending",
       "access": "See agency terms",
       "reviewedOn": "2026-11-27"
+    },
+    {
+      "url": "https://maps.pandai.com/SanSabaCAD/",
+      "source": "https://sansabacad.org/home/map",
+      "label": "San Saba — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "San Saba County",
+      "status": "District-published map link followed; application response received without readable map content.",
+      "reviewStatus": "Official district source reviewed; interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-01",
+      "access": "See agency terms"
     }
   ],
   "Schleicher": [
@@ -20104,6 +20118,20 @@
       "status": "Published page located; individual searches not tested.",
       "reviewStatus": "Page identified in web search results; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/schleichercad/",
+      "source": "https://www.schleichercad.org/",
+      "label": "Schleicher — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Schleicher County",
+      "status": "District-published map link followed; application response received without readable map content.",
+      "reviewStatus": "Official district source reviewed; interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-01",
       "access": "See agency terms"
     }
   ],
@@ -20182,6 +20210,20 @@
       "status": "Published page located; individual searches not tested.",
       "reviewStatus": "Page identified in web search results; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/scurrycad/index.html",
+      "source": "https://scurrytex.com/",
+      "label": "Scurry — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Scurry County",
+      "status": "District-published map link followed; application response received without readable map content.",
+      "reviewStatus": "Official district source reviewed; interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-01",
       "access": "See agency terms"
     }
   ],
