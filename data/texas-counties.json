@@ -18794,6 +18794,20 @@
       "reviewStatus": "Source page reviewed; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-26",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/rainscad/",
+      "source": "https://rainscad.org/",
+      "label": "Rains — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Rains County",
+      "status": "Official district map destination reached; interactive rendering and parcel queries not tested.",
+      "reviewStatus": "Official district source and application destination reviewed; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-12-01",
+      "access": "See agency terms"
     }
   ],
   "Randall": [
@@ -19197,6 +19211,20 @@
       "reviewStatus": "Indexed source identified; automated live access failed",
       "reviewedOn": "2026-11-30",
       "access": "See agency or provider terms"
+    },
+    {
+      "url": "https://reeves-cad.org/maps",
+      "source": "https://reeves-cad.org/",
+      "label": "Reeves — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Reeves County",
+      "status": "Official district map destination reached; interactive rendering and parcel queries not tested.",
+      "reviewStatus": "Official district source and application destination reviewed; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-12-01",
+      "access": "See agency terms"
     }
   ],
   "Refugio": [
@@ -19551,6 +19579,20 @@
       "status": "Published page located; individual searches not tested.",
       "reviewStatus": "Page identified in web search results; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://runnelscad.maps.arcgis.com/apps/webappviewer/index.html?id=2ec16f599b7247a6b30875ea5b353123",
+      "source": "https://runnelscad.org/",
+      "label": "Runnels — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Runnels County",
+      "status": "Official district map destination reached; interactive rendering and parcel queries not tested.",
+      "reviewStatus": "Official district source and application destination reviewed; interactive functionality and terms audit pending",
+      "reviewedOn": "2026-12-01",
       "access": "See agency terms"
     }
   ],
