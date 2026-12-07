@@ -11289,6 +11289,20 @@
       "reviewStatus": "Official or district-branded page identified in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/hartleycad/",
+      "source": "https://hartleycad.org/",
+      "label": "Hartley — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Hartley County",
+      "status": "Official district map link followed; application returned no readable map content.",
+      "reviewStatus": "Official district source reviewed; interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-07",
+      "access": "See agency terms"
     }
   ],
   "Haskell": [
@@ -11836,6 +11850,20 @@
       "reviewStatus": "Published source reviewed; interactive audit pending",
       "reviewedOn": "2026-11-26",
       "access": "See agency terms; use official service directly"
+    },
+    {
+      "url": "https://gis.bisclient.com/hillcad/",
+      "source": "https://hillcad.org/",
+      "label": "Hill — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Hill County",
+      "status": "Official district map link followed; application returned no readable map content.",
+      "reviewStatus": "Official district source reviewed; interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-07",
+      "access": "See agency terms"
     }
   ],
   "Hockley": [
@@ -15813,6 +15841,20 @@
       "reviewStatus": "Search interface identified in published source; interactive functionality and terms audit pending",
       "access": "See agency terms",
       "reviewedOn": "2026-11-27"
+    },
+    {
+      "url": "https://gis.bisclient.com/marioncad/",
+      "source": "https://www.marioncad.org/home/map",
+      "label": "Marion — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Marion County",
+      "status": "Official district map link followed; application returned no readable map content.",
+      "reviewStatus": "Official district source reviewed; interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-07",
+      "access": "See agency terms"
     }
   ],
   "Martin": [
@@ -16408,6 +16450,20 @@
       "status": "Published search or service page identified; queries not tested.",
       "reviewStatus": "Source indexed in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/mcmullencad/",
+      "source": "https://mcmullencad.org/",
+      "label": "McMullen — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "McMullen County",
+      "status": "Official district map link followed; application returned no readable map content.",
+      "reviewStatus": "Official district source reviewed; interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-07",
       "access": "See agency terms"
     }
   ],
