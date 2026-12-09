@@ -22928,6 +22928,20 @@
       "reviewStatus": "Published official source inspected; individual queries and commercial-use clearance not verified",
       "reviewedOn": "2026-11-30",
       "access": "Linked vendor requires login; see provider terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/wallercad/",
+      "source": "https://waller-cad.org/",
+      "label": "Waller — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Waller County",
+      "status": "Official district outbound map link followed; response contains no readable map content.",
+      "reviewStatus": "Official outbound link verified; interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
+      "access": "See agency terms"
     }
   ],
   "Ward": [
@@ -23711,6 +23725,20 @@
       "reviewStatus": "Search interface identified in published source; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-28",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/wilsoncad/",
+      "source": "https://wilson-cad.org/",
+      "label": "Wilson — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Wilson County",
+      "status": "Official district outbound map link followed; response contains no readable map content.",
+      "reviewStatus": "Official outbound link verified; interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
+      "access": "See agency terms"
     }
   ],
   "Winkler": [
@@ -24257,6 +24285,20 @@
       "status": "Published service page identified; individual queries not tested.",
       "reviewStatus": "Source indexed in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/zapatacad/",
+      "source": "https://zapatacad.com/",
+      "label": "Zapata — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Zapata County",
+      "status": "Official district outbound map link followed; response contains no readable map content.",
+      "reviewStatus": "Official outbound link verified; interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
       "access": "See agency terms"
     }
   ],
