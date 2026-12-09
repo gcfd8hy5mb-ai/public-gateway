@@ -11854,6 +11854,20 @@
       "reviewStatus": "Published source inspected; individual queries and commercial-use clearance not verified",
       "reviewedOn": "2026-11-30",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://hidalgoad.org/tax-information",
+      "source": "https://hidalgoad.org/tax-information",
+      "label": "Hidalgo — Mapping access page",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Hidalgo County",
+      "status": "Official site indexed with Map Search option; direct map URL not established.",
+      "reviewStatus": "Provisional mapping resource; interactive functionality, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
+      "access": "See agency terms"
     }
   ],
   "Hill": [
@@ -16583,6 +16597,20 @@
       "reviewStatus": "Published tax search form inspected; individual queries and terms audit pending",
       "reviewedOn": "2026-11-30",
       "access": "Use official service directly; see agency terms"
+    },
+    {
+      "url": "https://www.mclennancad.org/maps",
+      "source": "https://www.govdir.com/resource/tx-mclennan-county-parcel-map",
+      "label": "McLennan — Mapping access page",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "McLennan County",
+      "status": "Third-party directory identifies mapping destination; destination opened but no readable content returned.",
+      "reviewStatus": "Provisional mapping resource; interactive functionality, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
+      "access": "See agency terms"
     }
   ],
   "McMullen": [
@@ -20020,6 +20048,20 @@
       "status": "Appraisal district website listed by Texas Association of Appraisal Districts; not a direct record search.",
       "reviewStatus": "Association directory reference reviewed; destination not independently tested",
       "access": "See agency for terms"
+    },
+    {
+      "url": "https://www.rockwallcad.com/maps",
+      "source": "https://www.govdir.com/resource/tx-rockwall-county-parcel-viewer",
+      "label": "Rockwall — Mapping access page",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Rockwall County",
+      "status": "Third-party directory identifies mapping destination; destination opened but no readable content returned.",
+      "reviewStatus": "Provisional mapping resource; interactive functionality, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
+      "access": "See agency terms"
     }
   ],
   "Runnels": [
@@ -22912,6 +22954,20 @@
       "reviewStatus": "Search form and terms inspected",
       "access": "Provider terms restrict commercial use and unauthorized linking; approval needed before commercial integration.",
       "reviewedOn": "2026-11-30"
+    },
+    {
+      "url": "https://www.arcgis.com/apps/mapviewer/index.html?webmap=db2c6abd3822432c8267cbd96fd6771c",
+      "source": "https://www.govdir.com/resource/tx-walker-county-gis-map",
+      "label": "Walker — GIS map viewer",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Walker County",
+      "status": "Third-party directory identifies mapping destination; destination opened but no readable content returned.",
+      "reviewStatus": "Provisional mapping resource; interactive functionality, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
+      "access": "See agency terms"
     }
   ],
   "Waller": [
@@ -23265,6 +23321,20 @@
       "reviewStatus": "Agency endpoint checked; direct search form not verified",
       "access": "See agency for terms",
       "reviewedOn": "2026-11-30"
+    },
+    {
+      "url": "https://www.webbcad.org/maps",
+      "source": "https://www.govdir.com/resource/tx-webb-county-parcel-map",
+      "label": "Webb — Mapping access page",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Webb County",
+      "status": "Third-party directory identifies mapping destination; destination opened but no readable content returned.",
+      "reviewStatus": "Provisional mapping resource; interactive functionality, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
+      "access": "See agency terms"
     }
   ],
   "Wharton": [
