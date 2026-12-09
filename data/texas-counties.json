@@ -18086,6 +18086,20 @@
       "reviewStatus": "Search form and provider terms inspected; direct integration deferred",
       "access": "Search provider restricts commercial use and unauthorized linking; obtain provider approval before commercial integration.",
       "reviewedOn": "2026-11-30"
+    },
+    {
+      "url": "https://gis.bisclient.com/nuecescad/",
+      "source": "https://nuecescad.net/",
+      "label": "Nueces — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Nueces County",
+      "status": "Official district map link followed; application page responded without readable map content.",
+      "reviewStatus": "Official outbound link verified; interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
+      "access": "See agency terms"
     }
   ],
   "Ochiltree": [
@@ -18399,6 +18413,20 @@
       "status": "Official district referral to proposed tax rate database; not payment balance search.",
       "reviewStatus": "Published official source identified in web research; linked service and terms not tested",
       "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/orangecad/",
+      "source": "https://orangecad.net/",
+      "label": "Orange — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Orange County",
+      "status": "Official district map link followed; application page responded without readable map content.",
+      "reviewStatus": "Official outbound link verified; interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
       "access": "See agency terms"
     }
   ],
@@ -23499,6 +23527,20 @@
       "status": "Official county tax office links property account search and payment; individual search not tested.",
       "reviewStatus": "Official county source identified; linked service functionality and terms not tested",
       "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://gisweb.wcad.org/parcelmap/",
+      "source": "https://www.wcad.org/maps-and-mapping-applications/",
+      "label": "Williamson — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Williamson County",
+      "status": "Official district map link followed; application page responded without readable map content.",
+      "reviewStatus": "Official outbound link verified; interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
       "access": "See agency terms"
     }
   ],
