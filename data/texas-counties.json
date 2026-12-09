@@ -649,6 +649,20 @@
       "reviewStatus": "Official published source reviewed; individual queries and terms not tested",
       "reviewedOn": "2026-11-30",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://travis.prodigycad.com/maps",
+      "source": "https://traviscad.org/propertysearch",
+      "label": "Travis — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Travis County",
+      "status": "Official district map link followed; destination responded; interactive functionality not tested.",
+      "reviewStatus": "Official district source reviewed; interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
+      "access": "See agency terms"
     }
   ],
   "Collin": [
@@ -10104,6 +10118,20 @@
       "reviewStatus": "Search page located in web research; interactive queries and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.gonzalescad.org/home/map",
+      "source": "https://www.gonzalescad.org/",
+      "label": "Gonzales — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Gonzales County",
+      "status": "Official district map link followed; destination responded; interactive functionality not tested.",
+      "reviewStatus": "Official district source reviewed; interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
+      "access": "See agency terms"
     }
   ],
   "Gray": [
@@ -10597,6 +10625,20 @@
       "reviewStatus": "Official source link reviewed; endpoint and terms audit pending",
       "reviewedOn": "2026-11-26",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/guadalupecad/",
+      "source": "https://guadalupead.org/",
+      "label": "Guadalupe — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Guadalupe County",
+      "status": "Official district map link followed; destination responded; interactive functionality not tested.",
+      "reviewStatus": "Official district source reviewed; interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
+      "access": "See agency terms"
     }
   ],
   "Hale": [
@@ -10766,6 +10808,20 @@
       "status": "Clerk publishes recording requirements and fees; no direct search confirmed.",
       "reviewStatus": "Official published source inspected; individual queries and provider terms not tested",
       "reviewedOn": "2026-11-30",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://hallcad.org/home/map",
+      "source": "https://hallcad.org/",
+      "label": "Hall — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Hall County",
+      "status": "Official district map link followed; destination responded; interactive functionality not tested.",
+      "reviewStatus": "Official district source reviewed; interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
       "access": "See agency terms"
     }
   ],
@@ -10996,6 +11052,20 @@
       "reviewStatus": "Official or district-branded page identified in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.hardemancad.org/home/map",
+      "source": "https://www.hardemancad.org/",
+      "label": "Hardeman — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Hardeman County",
+      "status": "Official district map link followed; destination responded; interactive functionality not tested.",
+      "reviewStatus": "Official district source reviewed; interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
+      "access": "See agency terms"
     }
   ],
   "Hardin": [
@@ -11085,6 +11155,20 @@
       "reviewStatus": "Official published source reviewed; individual queries and terms not tested",
       "reviewedOn": "2026-11-30",
       "access": "See agency or provider terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/hardincad/",
+      "source": "https://hardin-cad.org/?vid=eRdamZSS9tS",
+      "label": "Hardin — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Hardin County",
+      "status": "Official district map link followed; destination responded; interactive functionality not tested.",
+      "reviewStatus": "Official district source reviewed; interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
+      "access": "See agency terms"
     }
   ],
   "Harrison": [
