@@ -19244,6 +19244,20 @@
       "reviewStatus": "Page identified in web search results; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/presidiocad/",
+      "source": "https://presidiocad.org/",
+      "label": "Presidio — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Presidio County",
+      "status": "Official district outbound map link followed; response contains no readable map content.",
+      "reviewStatus": "Official published link confirmed; interactive functionality, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
+      "access": "See agency terms"
     }
   ],
   "Rains": [
@@ -19525,6 +19539,20 @@
       "reviewStatus": "Page identified in web search results; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.reagancad.org/home/Custom?custurl=%2Fhome%2Fmap",
+      "source": "https://www.reagancad.org/",
+      "label": "Reagan — District map access (provisional)",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Reagan County",
+      "status": "Official Interactive Map menu link followed; page returned No Data Found during automated review.",
+      "reviewStatus": "Official published link confirmed; interactive functionality, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
+      "access": "See agency terms"
     }
   ],
   "Real": [
@@ -19615,6 +19643,20 @@
       "reviewStatus": "Published source identified; recorder duty established by Texas Local Government Code Chapter 193 (https://tcss.legis.texas.gov/resources/LG/htm/LG.193.htm); individual record access not tested",
       "reviewedOn": "2026-11-30",
       "access": "Public agency referral; contact clerk for fees and access"
+    },
+    {
+      "url": "https://gis.bisclient.com/realcad/",
+      "source": "https://realcad.org/",
+      "label": "Real — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Real County",
+      "status": "Official district outbound map link followed; response contains no readable map content.",
+      "reviewStatus": "Official published link confirmed; interactive functionality, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
+      "access": "See agency terms"
     }
   ],
   "Red River": [
@@ -19883,6 +19925,20 @@
       "status": "Published page located; individual searches not tested.",
       "reviewStatus": "Page identified in web search results; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://www.refugiocad.org/home/Custom?custurl=%2Fhome%2Fmap",
+      "source": "https://www.refugiocad.org/",
+      "label": "Refugio — District map access (provisional)",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Refugio County",
+      "status": "Official Interactive Map menu link followed; page returned No Data Found during automated review.",
+      "reviewStatus": "Official published link confirmed; interactive functionality, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
       "access": "See agency terms"
     }
   ],
@@ -21098,6 +21154,20 @@
       "reviewStatus": "Published source identified; recorder duty established by Texas Local Government Code Chapter 193 (https://tcss.legis.texas.gov/resources/LG/htm/LG.193.htm); individual record access not tested",
       "reviewedOn": "2026-11-30",
       "access": "Public agency referral; contact clerk for fees and access"
+    },
+    {
+      "url": "https://www.shermancad.org/home/Custom?custurl=%2Fhome%2Fmap",
+      "source": "https://www.shermancad.org/",
+      "label": "Sherman — District map access (provisional)",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Sherman County",
+      "status": "Official Interactive Map menu link followed; page returned No Data Found during automated review.",
+      "reviewStatus": "Official published link confirmed; interactive functionality, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
+      "access": "See agency terms"
     }
   ],
   "Smith": [
@@ -21585,6 +21655,20 @@
       "status": "Published search interface identified; individual queries not tested.",
       "reviewStatus": "Search interface identified in published source; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-28",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://www.stonewallcad.org/home/Custom?custurl=%2Fhome%2Fmap",
+      "source": "https://www.stonewallcad.org/",
+      "label": "Stonewall — District map access (provisional)",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 3,
+      "jurisdiction": "Stonewall County",
+      "status": "Official Interactive Map menu link followed; page returned No Data Found during automated review.",
+      "reviewStatus": "Official published link confirmed; interactive functionality, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
       "access": "See agency terms"
     }
   ],
