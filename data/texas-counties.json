@@ -21641,6 +21641,20 @@
       "reviewStatus": "Source reviewed; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-26",
       "access": "Use official service directly; see agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/taylorcad/",
+      "source": "https://taylor-cad.org/data-downloads/",
+      "label": "Taylor — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Taylor County",
+      "status": "Official district outbound map link followed; no readable map content.",
+      "reviewStatus": "Published district mapping destination identified; interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
+      "access": "See agency terms"
     }
   ],
   "Terrell": [
@@ -22736,6 +22750,20 @@
       "reviewStatus": "Search interface identified in web index; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms; no automated collection authorized"
+    },
+    {
+      "url": "https://www.victoriacad.org/maps",
+      "source": "https://www.victoriacad.org/maps",
+      "label": "Victoria — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Victoria County",
+      "status": "Official district map search indexed; live page returned no readable content.",
+      "reviewStatus": "Published district mapping destination identified; interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
+      "access": "See agency terms"
     }
   ],
   "Walker": [
@@ -23025,6 +23053,20 @@
       "reviewStatus": "Search form and terms inspected",
       "access": "Provider terms restrict commercial use and unauthorized linking; approval needed before commercial integration.",
       "reviewedOn": "2026-11-30"
+    },
+    {
+      "url": "https://gis.bisclient.com/washingtoncad/",
+      "source": "https://washingtoncad.org/",
+      "label": "Washington — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Washington County",
+      "status": "Official district outbound map link followed; no readable map content.",
+      "reviewStatus": "Published district mapping destination identified; interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
+      "access": "See agency terms"
     }
   ],
   "Webb": [
