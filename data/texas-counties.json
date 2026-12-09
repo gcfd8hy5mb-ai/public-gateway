@@ -14788,6 +14788,20 @@
       "reviewStatus": "Source indexed in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/lambcad/",
+      "source": "https://lambcad.org/",
+      "label": "Lamb — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Lamb County",
+      "status": "Official district map link followed; response contains no readable map content.",
+      "reviewStatus": "Official published link verified; interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
+      "access": "See agency terms"
     }
   ],
   "Lampasas": [
@@ -14987,6 +15001,20 @@
       "status": "Published search or service page identified; queries not tested.",
       "reviewStatus": "Source indexed in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/lavacacad/",
+      "source": "https://lavacacad.com/",
+      "label": "Lavaca — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Lavaca County",
+      "status": "Official district map link followed; response contains no readable map content.",
+      "reviewStatus": "Official published link verified; interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
       "access": "See agency terms"
     }
   ],
@@ -17766,6 +17794,20 @@
       "status": "Published district service identified; individual queries not tested.",
       "reviewStatus": "Search page identified in published source; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://navarrocad.com/home/map",
+      "source": "https://navarrocad.com/home/",
+      "label": "Navarro — Interactive GIS map",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Navarro County",
+      "status": "Official district publishes direct map link; destination inaccessible to automated review.",
+      "reviewStatus": "Official published link verified; interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
       "access": "See agency terms"
     }
   ],
