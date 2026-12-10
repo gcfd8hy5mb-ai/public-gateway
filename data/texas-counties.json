@@ -10927,6 +10927,20 @@
       "reviewStatus": "Official published source reviewed; individual queries and terms not tested",
       "reviewedOn": "2026-11-30",
       "access": "See agency or provider terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/HAMILTONCAD/",
+      "source": "https://www.govdir.com/resource/tx-hamilton-county-cad-map",
+      "label": "Hamilton — GIS map viewer",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Hamilton County",
+      "status": "Third-party directory outbound link followed; application returned no readable content.",
+      "reviewStatus": "Provisional; official outbound link not independently confirmed; interactive functionality, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
+      "access": "See agency terms"
     }
   ],
   "Hansford": [
@@ -18624,6 +18638,20 @@
       "reviewStatus": "Source reviewed; interactive search not tested",
       "reviewedOn": "2026-11-26",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://experience.arcgis.com/experience/b64b1725fdc442d6919f05e3e4471365",
+      "source": "https://www.govdir.com/resource/tx-palo-pinto-county-gis-map",
+      "label": "Palo Pinto — GIS map viewer",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Palo Pinto County",
+      "status": "Third-party directory outbound link followed; application returned no readable content.",
+      "reviewStatus": "Provisional; official outbound link not independently confirmed; interactive functionality, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
+      "access": "See agency terms"
     }
   ],
   "Panola": [
@@ -24550,6 +24578,20 @@
       "status": "Published service page identified; individual queries not tested.",
       "reviewStatus": "Source indexed in web research; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/Youngcad/",
+      "source": "https://youngcad.org/",
+      "label": "Young — GIS map viewer",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Young County",
+      "status": "Official district outbound link followed; application returned no readable content.",
+      "reviewStatus": "Official published link confirmed; interactive functionality, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
       "access": "See agency terms"
     }
   ],
