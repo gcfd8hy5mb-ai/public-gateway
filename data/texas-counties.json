@@ -13441,6 +13441,20 @@
       "reviewStatus": "Search form inspected; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-28",
       "access": "See agency terms"
+    },
+    {
+      "url": "https://www.jimwellscad.org/maps",
+      "source": "https://felt.com/explore/jim-wells-county-texas",
+      "label": "Jim Wells — GIS map (provisional)",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Jim Wells County",
+      "status": "Third-party directory link followed; destination returned no readable application content.",
+      "reviewStatus": "Directory citation and destination response reviewed; official outbound link, interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
+      "access": "See agency terms"
     }
   ],
   "Johnson": [
@@ -17359,6 +17373,20 @@
       "jurisdiction": "Montague County",
       "reviewedOn": "2026-11-30",
       "access": "See provider terms; commercial-use clearance not verified"
+    },
+    {
+      "url": "https://montaguecad.southwestdatasolutions.com/MainMap",
+      "source": "https://felt.com/explore/montague-county-texas",
+      "label": "Montague — GIS map (provisional)",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Montague County",
+      "status": "Third-party directory link followed; destination returned no readable application content.",
+      "reviewStatus": "Directory citation and destination response reviewed; official outbound link, interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
+      "access": "See agency terms"
     }
   ],
   "Montgomery": [
@@ -18720,6 +18748,20 @@
       "status": "Published page located; individual searches not tested.",
       "reviewStatus": "Page identified in web search results; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/panolacad/",
+      "source": "https://platbookmapper.com/texas/panola-county/",
+      "label": "Panola — GIS map (provisional)",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Panola County",
+      "status": "Third-party directory link followed; destination returned browser compatibility error.",
+      "reviewStatus": "Directory citation and destination response reviewed; official outbound link, interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
       "access": "See agency terms"
     }
   ],
@@ -21390,6 +21432,20 @@
       "reviewStatus": "Source inspected; direct search verification pending",
       "access": "See agency for terms",
       "reviewedOn": "2026-11-30"
+    },
+    {
+      "url": "https://somervellcad.southwestdatasolutions.com/MainMap",
+      "source": "https://www.govdir.com/resource/tx-somervell-county-parcel-map",
+      "label": "Somervell — GIS map (provisional)",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Somervell County",
+      "status": "Third-party directory link followed; destination returned no readable application content.",
+      "reviewStatus": "Directory citation and destination response reviewed; official outbound link, interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
+      "access": "See agency terms"
     }
   ],
   "Starr": [
@@ -22498,6 +22554,20 @@
       "reviewStatus": "Search interface identified in web index; interactive functionality and terms audit pending",
       "reviewedOn": "2026-11-27",
       "access": "See agency terms; no automated collection authorized"
+    },
+    {
+      "url": "https://gis.bisclient.com/trinitycad/",
+      "source": "https://felt.com/explore/trinity-county-texas",
+      "label": "Trinity — GIS map (provisional)",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Trinity County",
+      "status": "Third-party directory link followed; destination returned no readable application content.",
+      "reviewStatus": "Directory citation and destination response reviewed; official outbound link, interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
+      "access": "See agency terms"
     }
   ],
   "Tyler": [
@@ -22561,6 +22631,20 @@
       "status": "Dedicated appraisal search page identified; individual queries not tested.",
       "reviewStatus": "Public search page identified in web results; interactive audit pending",
       "reviewedOn": "2026-11-26",
+      "access": "See agency terms"
+    },
+    {
+      "url": "https://gis.bisclient.com/tylercad/",
+      "source": "https://felt.com/explore/tyler-county-texas",
+      "label": "Tyler — GIS map (provisional)",
+      "recordTypes": [
+        "Property Maps"
+      ],
+      "destinationTier": 2,
+      "jurisdiction": "Tyler County",
+      "status": "Third-party directory link followed; destination returned no readable application content.",
+      "reviewStatus": "Directory citation and destination response reviewed; official outbound link, interactive rendering, parcel queries and terms audit pending",
+      "reviewedOn": "2026-12-09",
       "access": "See agency terms"
     }
   ],
